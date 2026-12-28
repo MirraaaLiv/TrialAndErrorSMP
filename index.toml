@@ -605,9 +605,8 @@ hash = "3529bc9c3a7b54933869be1d1d84a948d091c3d6064bbb6b17874d7c153b4dca"
 metafile = true
 
 [[files]]
-file = "mods/ftb-xmod-compat.pw.toml"
-hash = "a5d8d95f1b4cf8420e7e44ba3f607db4b2de41c8bde6084fc28cf3ad1552fcd2"
-metafile = true
+file = "mods/ftb-xmod-compat-neoforge-21.1.15.jar"
+hash = "bd402a6d2dd6e32932e4cd4f8b5df40f08b50253d055da01037775fa2d81ccf5"
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
