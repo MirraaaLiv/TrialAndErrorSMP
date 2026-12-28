@@ -1,88 +1,3948 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/ftbquests/quests/ae2.snbt"
-hash = "9d1538b408098beafaca8e8ef4d9b6f71562fbec2e645227b5fbc103e117493e"
+file = "config/ftbquests/quests/README.md"
+hash = "d0e63efe1171561178387eea0c21960708ea4dd63e20d90c77b1c9697191b63f"
 
 [[files]]
-file = "config/ftbquests/quests/apotheosis_2.snbt"
-hash = "47b600814f0fa5b289f59bbe4e462706720e37b90a0429b2355b1a01db3d3af7"
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "a4b5252519161f4ceff66f50d41481f6506eecae1bc6782eb8ae11255a632203"
 
 [[files]]
-file = "config/ftbquests/quests/apotheosis_gear.snbt"
-hash = "f90e9a99116e1ec0f50464b30f3e6f9a4345eba33942a01fa878c7db89fcee7c"
+file = "config/ftbquests/quests/chapters/apotheosis_2.snbt"
+hash = "66d9ff1addcae5a6d04d03d29c9b75c8514cc64fe25d6088743ed2dc3a4c551f"
 
 [[files]]
-file = "config/ftbquests/quests/apothic_enchanting.snbt"
-hash = "bbdda5009c7bf8c69f9254e71f4530a69ac36078388a197a7920c50fd6071a01"
+file = "config/ftbquests/quests/chapters/apotheosis_gear.snbt"
+hash = "36423fe415a5ff53f9c35dd3710950b179fe335aa203b2f88b6f897f20aa4656"
 
 [[files]]
-file = "config/ftbquests/quests/applied_energistics_2.snbt"
-hash = "4b8ff0106ac95e4ea805f484d7d01bdee2972987172d44c6c6a004af00d38d4d"
+file = "config/ftbquests/quests/chapters/apothic_enchanting.snbt"
+hash = "b239af464357aa56d98147b42febe02e8468621a30b4422e7b9bce5e5f2cb999"
 
 [[files]]
-file = "config/ftbquests/quests/ars_nouveau.snbt"
-hash = "82207fbcbdb58ffbc185da30a2213014459bc80bc72b2145f50a92f7a65db05e"
+file = "config/ftbquests/quests/chapters/applied_energistics_2.snbt"
+hash = "a37946e31ec18547d145bfc6028fd792810900ec33cf9ff3df3ff2e7062e924c"
 
 [[files]]
-file = "config/ftbquests/quests/ars_nouveau2.snbt"
-hash = "c3e2fa2eee42e3afa7d451524693f2e8b03f6f75ede9f4d0692b1c70f3f0aa7c"
+file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
+hash = "d85431d20a30696077d63e5d53028c5c381c30c7a3522de4ebdb4e980a696964"
 
 [[files]]
-file = "config/ftbquests/quests/artifacts.snbt"
-hash = "d03b41b5c34530ab80a7a68155634ac4b33b9ba1c3f768ada97126993eeb3232"
+file = "config/ftbquests/quests/chapters/artifacts.snbt"
+hash = "e336adb7d52066a543a987c91742703a87661440005781a2d4921b86afdbedaa"
 
 [[files]]
-file = "config/ftbquests/quests/cooking_and_brewing.snbt"
-hash = "a89b053e127f39a8ddc1782d3557d911737eb52fbccf2dd39d39569af2dc610f"
+file = "config/ftbquests/quests/chapters/create.snbt"
+hash = "96ac1eab118e3c582e252fa56b5877e98adcaddc8bc9f518d57cc54c27eb8639"
 
 [[files]]
-file = "config/ftbquests/quests/create.snbt"
-hash = "f32e429a185ce659c42e46e932c113ae223a53821e2662dead2a9e77244a1742"
+file = "config/ftbquests/quests/chapters/create_addons.snbt"
+hash = "111208cb9f07fce46c6787a8bca18fa541bb466ba95f02427769c9dee0bb9ebb"
 
 [[files]]
-file = "config/ftbquests/quests/create2.snbt"
-hash = "b53a1ade39e56da054a6dace1601a06c5084fa66a9b29c7180162e85d3171548"
+file = "config/ftbquests/quests/chapters/extended__advanced_ae.snbt"
+hash = "71c32d8bef32b9c6d3f195a7f1abeadd96eb3af312266b6505308cbb2012d22f"
 
 [[files]]
-file = "config/ftbquests/quests/create_addons.snbt"
-hash = "40f0a2c9396c2a70fc103d55be7b734e68e713d74490cdd49a5733df1062a1a6"
+file = "config/ftbquests/quests/chapters/ice__fire.snbt"
+hash = "93d9531122509d826c03f5b2cfeaae7f46f4d67da1bead4ce283687921d31629"
 
 [[files]]
-file = "config/ftbquests/quests/extended__advanced_ae.snbt"
-hash = "c85eb872124a31f9e12d8a2b01f3baddc5380df301def75cdd3a0c23af413a69"
+file = "config/ftbquests/quests/chapters/iron_spells_and_spellbooks.snbt"
+hash = "b33679f2da0745dce6b0ea5d96f3431d7e068f4a3f97fc0e492d0c463fc06186"
 
 [[files]]
-file = "config/ftbquests/quests/food_and_farming.snbt"
-hash = "8aefdf0425a5e84fbadd15b66e8c98d4b055825b3053a324e42d399008adffad"
+file = "config/ftbquests/quests/chapters/oritech.snbt"
+hash = "71bb12d0257f7a1da7138dfc39cd3368b94b002e5df24b38b01394a81b11adf2"
 
 [[files]]
-file = "config/ftbquests/quests/general_storage.snbt"
-hash = "314fcba74ddb059ca16fb2473a192866ba7c529a8cd11c0ba408be1395e7335b"
+file = "config/ftbquests/quests/chapters/storage.snbt"
+hash = "bb85ca78a4b669b813945743805e7be8c9e4e7b7f872f4a8ae3264bef358bd3c"
 
 [[files]]
-file = "config/ftbquests/quests/ice__fire.snbt"
-hash = "ac12d1b26bd9e189ff5b07476a52d37e7565326671e63bc4345788186f812482"
+file = "config/ftbquests/quests/chapters/welcome.snbt"
+hash = "67f3dbc3e096dcafca0a6689414d18411ddd1e502e4ea4d3940f89350b7471e5"
 
 [[files]]
-file = "config/ftbquests/quests/iron_spells_and_spellbooks.snbt"
-hash = "000d2d77cfc84717ee9a67e801efa94496f7f66bcf3096ef6550b9b392dab972"
+file = "config/ftbquests/quests/data.snbt"
+hash = "1fb270b17e98da2deecd201d143989d38d568a5ccd6c64f2572ee34138bf2a43"
 
 [[files]]
-file = "config/ftbquests/quests/irons_spells_spellbooks.snbt"
-hash = "e235bd837f8c136eb637a73b520c594081ffc8dac862e4b4a05c2db5f046f3b9"
+file = "config/ftbquests/quests/lang/el_gr.snbt"
+hash = "65f5cbda5dd5ff8d6b93cb260e89e8fa80652da5bb9d5ff603ba00c6d4318eb3"
 
 [[files]]
-file = "config/ftbquests/quests/oritech.snbt"
-hash = "b008e6d2665d2c76751a204d24fbfce31f599f4422fb8384a1cbbcab0b38c297"
+file = "config/ftbquests/quests/lang/el_gr/chapter_group.snbt_merged"
+hash = "d8a206ee5989f322e148d1adcda7295d95bc79b9a0994376e278ca67fea4e22c"
 
 [[files]]
-file = "config/ftbquests/quests/oritech2.snbt"
-hash = "1bc93f2c384abddaffe4ebf99d490ba82393c6f5434eada0ea5afded3e37925f"
+file = "config/ftbquests/quests/lang/el_gr/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "6bd501bab5da4a5e1e6fe453bccbc596312bd614fca062c742b9f9dc0ebf0ae2"
 
 [[files]]
-file = "config/ftbquests/quests/welcome.snbt"
-hash = "2bd438acc9371b9c3fb55191b054e42467d8a039d98bd3877437d6274a400dd3"
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "46d93646d093f758584faefdd36afa1035c7cd4e91d981a7123fe161a6daa494"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapter.snbt_merged"
+hash = "630a35fed0d22e5b4d367ed20b47fc5886dbe5e6e890aad22c5ea320ceddbd2a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt_merged"
+hash = "ebcb21f28d539548b230846d12c5c0f142f6ee6922c0ee94ec972d0a9879f19b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "188165b36ab47e67284ffeabab690ecae67607baac2502ac0023f951e3d4c00b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/aether.snbt_merged"
+hash = "b4718110288446a85cb1cfdc328983ee4a38b62b4a25aa62948c2e98dbe7dc67"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/allthemodium.snbt_merged"
+hash = "1861a438395e3d1e89ce3fa38e60b653e0cc0bc62950f9a452fed7fe3cdf6223"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis_2.snbt_merged"
+hash = "9c63002f08c0b84d6ad079f8c9d6bd86a22c32b1cd41aaf0e50d90063d34bd66"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis_gear.snbt_merged"
+hash = "4e035d99684f4d8a6633f8aa10adbbff2f1b5d6d41028f997e46e96a79fcb468"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/apothic_enchanting.snbt_merged"
+hash = "c2bfc987fcf5488d5b00b8f834db970eb75eec184904b5bd2c4a04892c480af7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/applied_energistics_2.snbt_merged"
+hash = "3d065ace89dbbb337c8b67cc46b8b7d4104e2acfa3d987b062904cedb951a001"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/ars_nouveau.snbt_merged"
+hash = "60beacccd626db6f613ebf3aa479189efd5e82d7ea059ca96ccd18f16bfb2445"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/artifacts.snbt_merged"
+hash = "c8d5509f1f9e70a0a872e7fe4f67b5f42b1b6c988f2a2eb22abe1e9de863aa5e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/auroral.snbt_merged"
+hash = "5a27890a8593424e436d3c3bd7d15bef45c7b86c16984573ffc44a914c08018d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/basic_armor.snbt_merged"
+hash = "e4224ecc5c5fd3891b49c60cbdb0f6b49394246825b1a1d98d93a24cabda7d42"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/basic_logistics.snbt_merged"
+hash = "3eaf466ac30d1cc9ae1830a6d6581338337cf868c358bd43861039b29b5a7273"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/basic_power.snbt_merged"
+hash = "c31064fdbd58a387c22facc1448398561e207f3f0cbee3d02b55dbf5a6f34179"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/basic_tools.snbt_merged"
+hash = "94ac3581515bb580ee28113c983ebeeadb67c77fc4cbb38388129f389db6f730"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/bounty_board.snbt_merged"
+hash = "1d554332734e610aaf951090eb1f2f33d956aaa6f21fc6725d50509b72990827"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/building_tips.snbt_merged"
+hash = "29e12c23a4ea29ffd2e0191f1e3c309ccc0aefccc86899d8855bd44be5c26e87"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/bumblezone.snbt_merged"
+hash = "18a8ad9c9aa441a764ac8a83af605bd49bfa44df71a73426184d89e3d2cbf5ae"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/cataclysm.snbt_merged"
+hash = "a429e7249a99fb20b65e6efa489afe073595d17f563bf0e3e180f691a285dcca"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/chapter_2_the_star.snbt_merged"
+hash = "4001181457464d88815e1a637773f9756248c1998fefb2af22105178818b6202"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/create.snbt_merged"
+hash = "3fb6b86ba53e304617241768ff744478375d28ddd44dac1475dce60f4b66716c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/create_addons.snbt_merged"
+hash = "4df4ac44e086fbf5d2402c179b7b3470d1eddd7a98cc8d469878ac26b9da8096"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/deeper_and_darker.snbt_merged"
+hash = "3d73f404634ecece6ba03a89dd4b1aea378aed8d16074da7232bb8e0a96fcecd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/draconic_evolution.snbt_merged"
+hash = "c9961389782ee29f7acd9f8eea37e0670c18e1986f0f18e54adb5426ba47fe24"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "d43e6276f463ee12033617b5d38f71c26c4cd1a6e53da4554c9cbf9067c31234"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/eternal_starlight.snbt_merged"
+hash = "955057ab037dbd281ef2f50ff1404161529a585a19fc0f690adf687de3bb86f3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/evilcraft.snbt_merged"
+hash = "432719c944ac2a58d13468bd91609f1d5ce4849d8ccc5e66ca2a3c4269e7f370"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/extended__advanced_ae.snbt_merged"
+hash = "7d37df42a027bf68649fb3f93ce8ce86ab4f10432bbea3b9113bbf0bb8a3351f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/extreme_reactors.snbt_merged"
+hash = "3973f72edcd0df044516f4ebbd1642149694f845e3849ced79a79875b028f074"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/food_and_farming.snbt_merged"
+hash = "7a863652b4de69a57a504357381370d0b0f3bb39d57cdd9d66de100bbd8bd9e2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/forbidden__arcanus.snbt_merged"
+hash = "c42bd3ad521b4524a50abd89b221528980a5e719e5ac57fcc2991e0131f616ab"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/generators.snbt_merged"
+hash = "9864e911ce09bef9fd2af8bf2464fc5db5e170060960761af6544bbaee28240b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/hostile_neural_networks.snbt_merged"
+hash = "6206940ac81d15c7a55e1647cddb398790f0a9f158247eea7be0158425846c40"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/ice__fire.snbt_merged"
+hash = "51827139701fbbadf97dc85d5e4d54a8271b44cff8c4a4b923dc88c1866b1d4e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/immersive_engineering.snbt_merged"
+hash = "d184e026bfcdcf0bb5be3f2914686cf1a2615f3919befadde8fc581691266cf9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/industrial_foregoing.snbt_merged"
+hash = "ecfcfee546395bcd42893e53c9e41202aeec22e56f923700bcb5cb08e4a07f2f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/integrated_dynamics.snbt_merged"
+hash = "9af4f5f1841be7ecda0a8d86aa2c4b5608f2486fe165eda132269d75d410bd3c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "011b7273166c0ae7b9e249d4ff4c5583dee6a5b9a1aa5511ffc4102ceb937cdb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/justdirethings.snbt_merged"
+hash = "b25b90c83b3f9fa88bd38a6cb3d0072c2531d3820ed78ff048ec003af85bcdba"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/mahou_tsukai.snbt_merged"
+hash = "bbf734c5b38ad36957172bb4a67a73e46f75262a8eedc91b072f19646b0a80a1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/mainquestline_part_1.snbt_merged"
+hash = "439a2456683815f331c581cdff11a3179a5c5dbd4824520857bf00953f876dee"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/mekanism.snbt_merged"
+hash = "ba4d9e613c656ee5a3d59c3266c86740b6aad60e4c63c53006e540c629962e98"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/mekanism_reactors.snbt_merged"
+hash = "15b142304d833194ee2d7e05f94b238faf460161acd6e1ff2e52f0791c062b03"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/mi_digital.snbt_merged"
+hash = "d69ecd138754780a5c38f8785c268e4bcf87596f228be587fa7ddb9c95442154"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/mi_electric.snbt_merged"
+hash = "1a61a6d16e16a46391769df2ca8d66a21998c99661a94ab397724c0d5d0236f5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/mi_endgame.snbt_merged"
+hash = "cc9eb9ea240f54716a57683faa82970de15b1160333160870e1cff036751d5cb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/mi_steam.snbt_merged"
+hash = "fcf371a9409649a061ed9b3019599d3f7a54a0211b4b4146e879bcd103ce0f28"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/modular_router.snbt_merged"
+hash = "df4a9f0baf04fb1fb76ac0e04842ded2121461f353a09fef13a5c441e48c0b94"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/natures_aura.snbt_merged"
+hash = "1635bad6953c0d98cfa9d9cef2066d436bf44156fa717cf4caf18f83f53ddf3d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/neo_vitae.snbt_merged"
+hash = "1f5bb38a415a642a690b4e617669a2570c8e04c56a3ccb13d45dc1ae68897c39"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/occultism.snbt_merged"
+hash = "b5d0f5c751b548360769d34038d50346c2c97904a7f8766b187949aaa1f4e6b2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/oritech.snbt_merged"
+hash = "1dd459039333212b79526a8376aeabae8cbb3b7df8d65457e3d8ced8c9eacb0d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/pneumaticcraft.snbt_merged"
+hash = "208b4eaaa0312c4af204bfb0e6b906a511493d5642ba68525a63624984b0a1de"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/powah.snbt_merged"
+hash = "32fc56c4497f50211ff011104e2ffc22e4bc519cecb8b3526514e1158c0bad2c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/productive_bees.snbt_merged"
+hash = "bfc2de0f9d11dc3a23b519a38fddd49b54eabe0d0ccf7845bed0c96d82a6c6d2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/productive_trees.snbt_merged"
+hash = "078374ae05c5b6bd9c5e9787830802d5024b61e2f0722d07d624b5192ccb4a26"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/pylons.snbt_merged"
+hash = "508ec45b4b45dc30af4eecd06633ccd8b818b301a9cfb6d1888b57efd2a722c6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/railcraft.snbt_merged"
+hash = "955c73bd6a3177504e8ca5fd5e7eeaf8c327e36fe9f2698bda0740c41fb3dfcf"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/refined_storage.snbt_merged"
+hash = "3a58b5e7a967104fc9dd90df8f4372c0176552e97d852d34c27bc51e52d3ec4d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/relics.snbt_merged"
+hash = "e98f622cb646f7c615a3384507246c84d4f61cb3710184b757f810ee3f44e94f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/silent_gear.snbt_merged"
+hash = "0833eae4c0aaebf0cddd39030ec4841a6d9b5d97c3a9b52bddc4ab9c8cc32fc1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/storage.snbt_merged"
+hash = "71f946af709035a223eab0be147edb41723e39d45ed925500f95571ce5ea90d8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/theurgy.snbt_merged"
+hash = "8369ede0a07b0e1820dcb505501a1dd7cebb921f8843ddeba43605d2024ae7cd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/tips_and_tricks.snbt_merged"
+hash = "1862894135561f47b0324c4dfe8b8b93c5a07018605af147f08bd2bc77959f25"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/twilight_forest.snbt_merged"
+hash = "e404bd3a94a8b538a77224641241c7311776c9e92c32b232d708664ac9e0ed22"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/undergarden.snbt_merged"
+hash = "0b58d77ca8508d527fd86e395ed0d5e5e681692d76a6d48abb9ff072f6502cc7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/welcome.snbt_merged"
+hash = "90c2678e01b91c1a1b0a71c3e1aff606e64c2df9deb894e2d00105e10b6279df"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/xycraft.snbt_merged"
+hash = "ae66dd18af89a4f7f9e5c3fbe7eb0b5b63dc272c4b1a3cb7e31840bf2c761a62"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/file.snbt_merged"
+hash = "45f6e2392554dee375c09f7941b4be99765cf2a931e317f920ab8be2d59fd85e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/reward_table.snbt_merged"
+hash = "c11b5957a58c40077bf0d3d88a0618487d6406e8d63fee4cd2a59d045400eb82"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es.snbt"
+hash = "e2df911d81bededad8bcb2d960d7c059af198c870420d81632dd5c3d6f7f8b0c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapter.snbt_merged"
+hash = "ec305e0e0b95f303fd9bc181dfadf34a4d055333a403594ede70287bb59e9bcb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapter_group.snbt_merged"
+hash = "781c88b703b7b16f7b260cfa061c92f2b86bed8bedb40b54b5de6fe9a2581269"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "9ff2fe4704525692f060c529ee1d91291a3da3a40bd7ffa34ef1ce5d6498321c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/allthemodium.snbt_merged"
+hash = "1273c7ee0930c9130e00450c8371c1587bfd8fc6e80b730cc58d57079cfd5bf3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/apotheosis_2.snbt_merged"
+hash = "bdbac1f42b850096499819d8e9652a95e3d447998aef0721d6a145200ce45fdb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/apothic_enchanting.snbt_merged"
+hash = "7010360d76798f87ec6d3021be37a573fb35b08219ca1bb80d56ea74772e03a3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/applied_energistics_2.snbt_merged"
+hash = "f759ff10e161db8c79e2338349ac1f55486ec3c0fe868fb564d4e38b6f11b308"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/ars_nouveau.snbt_merged"
+hash = "847537521e83d09dc404734b0a779e91ea57ef8da6246d4643449dc7d1e3076c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/artifacts.snbt_merged"
+hash = "94ca030468e59259c5f2e56c245a16ac0d3607e0951019c7972762e17b95df45"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/basic_armor.snbt_merged"
+hash = "b18592dfacb0fe0ca9e064067d44a3afb7697b8c60142937183111cbe7b3b9aa"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/basic_logistics.snbt_merged"
+hash = "69225a7a4070f985d0ea8defb48065d88f6cc4d7627f6d6801df67e61a2b2059"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/basic_power.snbt_merged"
+hash = "225647520e4dab93263ede6e700702fb68e54e5269dbe53f2fa4d3631a4370b4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/basic_tools.snbt_merged"
+hash = "3ba3a9a5290d1ea932ee13fc3be773f19d4695bf00675d2c738c82ca04c4da8b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/bounty_board.snbt_merged"
+hash = "6d6c8c9544609a956a8e35e79d8f4ed771e1d71413aae07721dedcc3665e552e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/building_tips.snbt_merged"
+hash = "de8bc5d129b05603831a9d0292b27b694bce2a3f3350405e3f987604adf3e0df"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/bumblezone.snbt_merged"
+hash = "f7e294a6e2ece824216150682716095bf21f7e5f5a667317a79d5fedadc04e73"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/cataclysm.snbt_merged"
+hash = "505be23d465a12dd5493ce2a5b91bd85fe5a3e3fbe65e793ff65a617049f9526"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/chapter_2_the_star.snbt_merged"
+hash = "9982a88dfd45b069aff82f392c369332fc7636d7e453ef94cada766b0e4fbd39"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/create.snbt_merged"
+hash = "ef64cfc2967370465cfcd3c64474bbf94b45a4fa9c5294d2e3a07def7998f601"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "66efc7688fc1025d60fe5520298ac70ffcebbb9a7ca17361fc061abe1aedf9ff"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/eternal_starlight.snbt_merged"
+hash = "ff1d84c34fcc1b588f3c3684b6dd32d0adb6a19d1cffe5725ba4c209d32f1ef0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/evilcraft.snbt_merged"
+hash = "d9ee4f1259b61dea332d62b202de14e8a5d196ead606abda8b20c05e77e35b80"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/extreme_reactors.snbt_merged"
+hash = "46488268b421983889c545037a1da68c010692726f0044380128bf66b9555773"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/food_and_farming.snbt_merged"
+hash = "6204b4d4c6dd8118f5206725f2b4c28dc86be2c0268bed148f30b89e56d8a902"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/forbidden__arcanus.snbt_merged"
+hash = "489c0d8f6d9dda9c7cdf36757067d89d426ae0d6c87ad9df0779812efaa50052"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/generators.snbt_merged"
+hash = "7c6de08d6cd3f97a156d2b01a9d937a480b3b06bcd0af924f9cda36a6b585114"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/hostile_neural_networks.snbt_merged"
+hash = "062e43f27e7f3e8522e8f1ea653ebc0ac0a4d5ad2f2b6c8cf701d6a1b21b101e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/immersive_engineering.snbt_merged"
+hash = "e88ce70adf4033c3e80ae895ff0683d136b646260e1cf88da488cf7bfb87123b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/industrial_foregoing.snbt_merged"
+hash = "bab6aaf622fd4c6a274832c995df8904270c13631e35518f834407f0f2056d2a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/integrated_dynamics.snbt_merged"
+hash = "495453f353e1bd4fda30ea9572f711692a6073650c4214713ffc0af9d4066f94"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "ea17866accc83c4ac5a5e27c8ed88dc8b34d927021c30eed670ec198a32a6543"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/justdirethings.snbt_merged"
+hash = "60af57efd9c0820b3a6baae25ac44afaa19e903c5f06a7319c91335b6e9a74a9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/mahou_tsukai.snbt_merged"
+hash = "c9d3721c8c6e8b708986cc77ab24851f310fda950280209f093a57a50fe25655"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/mainquestline_part_1.snbt_merged"
+hash = "9c3803aed35706779fc33faccf698afbd5ca89d59d072cf218db1cf5f4457e2c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/mekanism.snbt_merged"
+hash = "ff0c63007d344aaa4e1da2b44c20e5c61fdad71c19d5864cd8b6d0e134e17b91"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/mekanism_reactors.snbt_merged"
+hash = "ec61aa2bb87f88ad2e1ce5cbbf9c7705ca998518ba795b5348987670e9a40fe9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/modular_router.snbt_merged"
+hash = "302ff5267ea32b32c344dbf47e4b5098098a3495bd7876068406b1cce83aae6a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/natures_aura.snbt_merged"
+hash = "1c9afb1a580495f9d4584f693df423ac4f768b797ee08142d5e2ca1780882c67"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/occultism.snbt_merged"
+hash = "4b64e17b992c9c3c3e150a6fff4f0d9b154703eb1ec6b732063cea7e0fbdd033"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/pneumaticcraft.snbt_merged"
+hash = "0d592f881993eff4d92d5d0c82a233d11273d99648f42499119dd4939f6d8840"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/powah.snbt_merged"
+hash = "be24909a84c96b3865b54e940f51f18932794de6eeb4bf966db1eb0a64336173"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/productive_bees.snbt_merged"
+hash = "57c7e774ba3a5e7165f2aba52ea1f1517c2e740f3b6e9b3b7a2ced7712e27190"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/productive_trees.snbt_merged"
+hash = "4bcae658f158f27491b2d8cbbccb2d1e43192c5288f9fd9f30cf2051abf3d9dd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/pylons.snbt_merged"
+hash = "516d2ae56731fd9d1c5403f965ac5792a65f48dea6bfbe1a7df937c26c1fc0f2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/railcraft.snbt_merged"
+hash = "ff6270de521748e9335d74ea2f5d517fefe796e8edbe4287e6f4104c25cfe070"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/relics.snbt_merged"
+hash = "3b9abd049d9ffe6f27546be9a0d58d50fc2968414fcf8f10bf8682529b1177a4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/rust_free_and_oiled.snbt_merged"
+hash = "ee5a62135fd9fe391f118c86dad9f08f11e35e07b7ab115bd90a679ab63e15f0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/silent_gear.snbt_merged"
+hash = "0b5482facf8255a7216a3fc6d130f6110b15dfc635613b92e9ff3430e743ee56"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/steam_age.snbt_merged"
+hash = "240a0234a4ba27c2bbdd56dce7242f4153ac7f5fe9fed056141ac61aab8d3be9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/storage.snbt_merged"
+hash = "e50af8c8b05c9888ddf031dfe90d5a40536be929a8236eac01fe40d7e1dd621c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/the_electric_age.snbt_merged"
+hash = "68efd9f275a46d3871cb0d6e4e6fa93ad7112651db2d23ae5fa88b6d8d7d6d98"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/theurgy.snbt_merged"
+hash = "7e985fcb6dfbd7e1942f120dc661772e807e66350b4dc2dc97e78d91e3ad0e5e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/tips_and_tricks.snbt_merged"
+hash = "e2650ae9038d68ad5f2a8019fb1d5fc08fe10b184f9d33434f0601b039e7f955"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/twilight_forest.snbt_merged"
+hash = "be547771e3181f150798d8e83d925a5dc86423f67db318f914c0485d885919dd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/undergarden.snbt_merged"
+hash = "fd1218eef822341913fcdac0bb39e371c04af1a26132562931460abfae7f682b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/welcome.snbt_merged"
+hash = "6d6e7c53d58090dbb96f0484531c49f6a8723d50bd64877a99bef3a19f7da44b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/chapters/xycraft.snbt_merged"
+hash = "bbe21383da5e1b7c405eeee9ec3d6b1a96bd552ae6d0c5e594d92d759d1b853f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/file.snbt_merged"
+hash = "45f6e2392554dee375c09f7941b4be99765cf2a931e317f920ab8be2d59fd85e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/es_es/reward_table.snbt_merged"
+hash = "e16c5bc7e64f14b4ae830e209ecac0ca224fa965321796e6d70d31ec4de1425f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr.snbt"
+hash = "3569997651d928681073150092458c730dff406d18a62ba4866949fd129e45ee"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapter.snbt_merged"
+hash = "4a199bf00fabd236d32b8798caaa80ab80b5bab3c6d3002e34b4094c3c58a50c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapter_group.snbt_merged"
+hash = "e327cb9ca573bf74a945a0ffb4425c9decc74341f5ed510885c748840cf220ed"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "a5429a8df97a2ebe5742f93c6ebbdc0630cf8df59fa72fd349e666933401559f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/aether.snbt_merged"
+hash = "87972488855fadead7df98e98934408d5d8ef7501be4895399a91aaff991d4df"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/allthemodium.snbt_merged"
+hash = "f80e121ccaed8d2e6040941f1a929a3514b7964cadee631e8935fa43877c131c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/apotheosis_2.snbt_merged"
+hash = "52b2136ac9924d0e400e248a3d4d9e257fdc8110175ba263f1abdf554b3350ab"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/apotheosis_gear.snbt_merged"
+hash = "c251bf0285b3d2c087979dceea27a54fefe5bc39d3d9337a35c94c9c44b225b6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/apothic_enchanting.snbt_merged"
+hash = "a6bf7dc9327c28e107320e631c9224b273cf926b353fb3da4881a99eeb416083"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/applied_energistics_2.snbt_merged"
+hash = "576729ac2bfc4ee59a27c865a0aa6176353d5cbf6ebe028f9db8413b8d250304"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/ars_nouveau.snbt_merged"
+hash = "bfc531151bad1c52ab1b4c94a46eff8ba3db3d63345370c4f1329c4d496ea5cd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/artifacts.snbt_merged"
+hash = "3cf2a4aafc02317de504f6c2200ef8208c3d1ba65e64d662e7299f99efa727af"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/auroral.snbt_merged"
+hash = "ad4e6021dd557346afe18eab8d83664eb7a30e4ceb26cb7dbb502f450c1732c4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/basic_armor.snbt_merged"
+hash = "79c8b4d0c07b6cc06c0e2125bc7f442fc5aca65eff967147ff3d569981ce1bb0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/basic_logistics.snbt_merged"
+hash = "1db7c0c62ceeb0b6f4a7f602d757a947f0f25845bf813f99ac6a7c723503378a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/basic_power.snbt_merged"
+hash = "51c1e33d005f32cd79b4c6b75f2b1ca6ba0a9ee22a59e5cd3410f4d27becaea1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/basic_tools.snbt_merged"
+hash = "bd1849970f1997293eae96bbe3805791a8c8a5f491b69c621826acc06de16658"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/bounty_board.snbt_merged"
+hash = "cf6700838b53413d777ecbbce8a45131fda42be474c10c28924b299248d922dc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/building_tips.snbt_merged"
+hash = "e185bd08b491f40f7242398ade73b5a05ca4376a1ffd01d77ff84c7aef842fb1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/bumblezone.snbt_merged"
+hash = "d8efe2b4dff401ed6d4445b112424375e697e79a8717fb74832e85db619477f7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/cataclysm.snbt_merged"
+hash = "c29dc53f0af37b2a8d1d201a91ef35c8b53d76bde3f39258e6c7e004b5a4c579"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/chapter_2_the_star.snbt_merged"
+hash = "44472245ad76b65f7ead850cc481622983c001d9e7535fc6f5222a59dde69ce2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/create.snbt_merged"
+hash = "a97a2ced8518ece4dfb17a53c72403d2d35f043291dd01cdc74042f253f9540f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/create_addons.snbt_merged"
+hash = "9bbc746816abb501f335588711718ecee8e0e8812d7fcb8ffe3eeaf5ee01f4b2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/deeper_and_darker.snbt_merged"
+hash = "94d5a93e24640020f162c44744e0075b6b17d5597a1715809d9f1b927410ff32"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/draconic_evolution.snbt_merged"
+hash = "1bbf4acb0835c4927e29b5bce67311e450bb97bd14f27c9d05f1a734a432c2a3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "b0b714181e32fd1e20bb97ed4cf15a109594b27d2709485bd9e2b9cd8017307a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/eternal_starlight.snbt_merged"
+hash = "3fcb2648c7c618b00d4652161a325c717ddfb15f31a248db7014290587fa170d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/evilcraft.snbt_merged"
+hash = "5c4e96747be1b8977d740a12af98f887fd577e5cf38e2e3c7204202158c00acc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/extended__advanced_ae.snbt_merged"
+hash = "d0dc5d7661422d8a22e778fa4cba9ab8f0596b3c72366a7f10911af04fc36e08"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/extreme_reactors.snbt_merged"
+hash = "0e84d5e051a60de640d5f81a08a77413b7836496dce558b1ac36df114958fed6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/food_and_farming.snbt_merged"
+hash = "e971b64f56daa292117fc962165d10e0e2f53c08a35bffa41358d23092faf347"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/forbidden__arcanus.snbt_merged"
+hash = "a7b01324d54dd88961f45ccc2e5a017c1377f9d89b83f1451b75a8eb16718bd6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/generators.snbt_merged"
+hash = "6cffbed95c5b683754eaefeb22f3700707eba5afda72e1c836e0aced1f9a4d0b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/hostile_neural_networks.snbt_merged"
+hash = "31547b9cb3703d4c4418a73b42fa17c3f722e58d7128d528f904347f04f9b5ce"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/ice__fire.snbt_merged"
+hash = "d2eba19c01fdad1a76d3cbbb981141c4f8391a16157909970af68da132988bca"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/immersive_engineering.snbt_merged"
+hash = "873e82e61a7d2c4e8d073c46c030df6e706a8e69971fab208aa1a50c0c19755c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/industrial_foregoing.snbt_merged"
+hash = "93543d7f53d4f25e77a0be312f80583bea7858a2e113e1c9a038e59a010df54e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/integrated_dynamics.snbt_merged"
+hash = "6e2639c7e44bb472378a118f0ae0bc3bff1b28d303557d31c3936aa7f3a0f7a3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "258c6eb60e25b01564dec8910f6e604efd00517ef24b0cc70043b8a1f4467c8e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/justdirethings.snbt_merged"
+hash = "2b162e5ab3e0950cfb7dd55aaf1e162a685752d805d7e1d62a655c10ef53ad36"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/mahou_tsukai.snbt_merged"
+hash = "4f3ea74c43633c72f7a7671377859a2bba10829f2c683ed62d27e0a6df80ad02"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/mainquestline_part_1.snbt_merged"
+hash = "ae02976fb52fd891c1d738dcec5aa8a124e904cfcc7d8464e51fbef91a879489"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/mekanism.snbt_merged"
+hash = "4c042eab87bc62ca272e16f061369b505312c4f71f2773cdc2aa924adc7d6ad0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/mekanism_reactors.snbt_merged"
+hash = "7abbfc181e13548cb4f65c23f294eb02738f5e5006d5989303443cf78be1fd3a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/mi_digital.snbt_merged"
+hash = "7a9323dae4a1d3745d2245f5802488f76f6f57a6702ac246b967c5cda7132362"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/mi_electric.snbt_merged"
+hash = "dd7344421dabe2b83e84814d80f0a71d9e566ef252835b7c2ed804acdc0aa41c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/mi_endgame.snbt_merged"
+hash = "21f4e2bd0f79a1a3b2126349633d591e71001242ab497d5717c350669530f69c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/mi_steam.snbt_merged"
+hash = "6062e385b67b97dd77107a77453d389e54ee3aa16484681bbfe3d0e3d39c3be7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/modular_router.snbt_merged"
+hash = "29acdb545fe4e1ac4e264f13efe3c29b9c97ec7bc25f9fca04134fcfe53a110b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/natures_aura.snbt_merged"
+hash = "0e7be4bfe46c14bc2c735b9f21d97061fb32666b03d90992e6ece5c0c1decaf1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/neo_vitae.snbt_merged"
+hash = "ee4533966c671402b2e8cc23957b29d24c4495d71249ad34aae05a10ea9e0603"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/occultism.snbt_merged"
+hash = "6a17c4317b68c49ee20b6a5b2eb1714ec4a102a8013b6fd8063bb4d6fb63c487"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/oritech.snbt_merged"
+hash = "9347d04d0cd59f43aed515a1c12e3d3f650c5af1de8b0f1a987386dd1c190cff"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/pneumaticcraft.snbt_merged"
+hash = "5d3f5eda00ec2b2a99e77ce10a1933a45745cb00d2fb9e2c0927dc44a5b63002"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/powah.snbt_merged"
+hash = "4a7945a06d8188136693140e465edb7f580dbe9c42cc95d9a455d05ce8df34c1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/productive_bees.snbt_merged"
+hash = "9251b4caf3a421e400dbb281ac603c64b99d8dd247a611867e2927b86954ac20"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/productive_trees.snbt_merged"
+hash = "6d8e6ab63fd67251820418b1c7585fc1c97a310e100722b8912e434b464b98ef"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/pylons.snbt_merged"
+hash = "217a33afec885472476cc0896f29eaec46e2d0ff37dc16dcb86f03a160e6f014"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/railcraft.snbt_merged"
+hash = "c553b8acd95cb7402597779f76307f866b6a4fba5d7644863a74e4fddc1e53d9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/refined_storage.snbt_merged"
+hash = "c61a8d66be7e0e89f58ba3b3c02af6b498f370975fa6c78d0faedc90a315893d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/relics.snbt_merged"
+hash = "4ef449803a8e6635523308e6a968bd8321605ff6f05dfedeaecb6ab3b4663664"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/silent_gear.snbt_merged"
+hash = "a5e29f555cf007d9f5eb8e7c43746861ccc87b83207c619d2b9e5fc87a062ee2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/storage.snbt_merged"
+hash = "553f30a62acf5381d53196040ca9e890fd0dd2572bae51e7ed69ce4e93275593"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/theurgy.snbt_merged"
+hash = "57701294249899e73c7c101594ee430d2211a0519eb48d1c3d76e15eac7d1719"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/tips_and_tricks.snbt_merged"
+hash = "c79fe6a31bbdeaf02df67b67dc90b87d3c505ccd8f6a626d17f1bf4ca94a120f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/twilight_forest.snbt_merged"
+hash = "d4f132f1d81200f968c83d27c992f206c077e17a522313f9d56857b1e1095093"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/undergarden.snbt_merged"
+hash = "725215375791e1d3df803e12d41606793b6d8b2bc80d8a8eab925d1d95ce4683"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/welcome.snbt_merged"
+hash = "3666ff5844f194ed7bbaafcb2e100378fb8b14879cd261bd4cd2578ebf5488d2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/chapters/xycraft.snbt_merged"
+hash = "0cd129c6d71ef5bb387a14da601ad0b2d75098b5a4e10c26a9ba4399493b28c3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/file.snbt_merged"
+hash = "fb76619d8b0115df64d2ebe5a519217c4c4692d6c81d83ab1afa32eacb721ca9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr/reward_table.snbt_merged"
+hash = "aa8827f28a663a98279630707bae47bf26368724056da2de2e0bcc4fe030e003"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id.snbt"
+hash = "7c77230e0ab1d9769365a63a2e477886ab30351d66d8004f6d13f189cdd1d1d6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapter.snbt_merged"
+hash = "57f21c9d95a03f63848f47ae7bbc12db8d555d5294edcf187069e512d4c94b67"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapter_group.snbt_merged"
+hash = "bc268e1e9706c175e6bb9aa91c85ceccf343fad4b49d811338f6fe1d6c8a5e1d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "02ab5dadff70cc9babebfdef9160c24109cdad9db979753b76f85392cd66b002"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/allthemodium.snbt_merged"
+hash = "6bd64bfc664c0127b7b272bff9225a350894991477e30e48e61745adb0d9beb6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/apotheosis_2.snbt_merged"
+hash = "6c7a2ce2b6bd0f872071060b001c1d3673906204b46e4eae14f2dc4813dc1d85"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/apotheosis_gear.snbt_merged"
+hash = "0854cc69aa32fc93ebd9cfbe5314010b7ab547badb8f9b820775dd4d35b40ef4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/apothic_enchanting.snbt_merged"
+hash = "72bc4729d02563f636db02ebb02961a68828b2233c2e002cccc0077d4452bf04"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/applied_energistics_2.snbt_merged"
+hash = "d342353222e021f6501bde350560c9a8980b4a10a453d08d5ff2133a716f1aca"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/ars_nouveau.snbt_merged"
+hash = "fb86e89145557af4a2f1fc3d01e6500dd8f7c3f55bb93f33f151d65573dc7324"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/artifacts.snbt_merged"
+hash = "01c019415efaf11a6f14735f90ff134baef5960c215d2a72146c281fb94b9dfc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/basic_armor.snbt_merged"
+hash = "e3344f490f2057286cf1b406124574d8d878e5e764e01f5659185ccd7a53bcac"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/basic_logistics.snbt_merged"
+hash = "47275074442f3ef36795ec6fe1e067ead63061958b5f0fde454dacbbfa65ee84"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/basic_power.snbt_merged"
+hash = "288a364be8c2e46bc3815bf0a3ee3a319e67ba25473fda9ca8446d6f2929918a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/basic_tools.snbt_merged"
+hash = "77ab1d2835d5f122a46680777f3f0d37ee3094d031d5465afc53df44b81c4885"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/bounty_board.snbt_merged"
+hash = "37911e7d4ac21c3a7c1a3089a6e7299f997962cbb395384a7ab7aaf061cad4b5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/building_tips.snbt_merged"
+hash = "014d0d4406970b2ccacaaffbd1f95ca41ba06f7b35c17c2d6f1fada929f54b0b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/bumblezone.snbt_merged"
+hash = "7d3c92fbd8022eca5d3a48ccdb1b8a302988298ff0d46bce96f5b63a24a70fee"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/cataclysm.snbt_merged"
+hash = "eae7254c782e6d142cdbbfd49b6514125d75f2fbfb0eeb2a0f130460824c6a0e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/chapter_2_the_star.snbt_merged"
+hash = "b29521713e40cc97d10bfd85159ac96f88f0bf72971bfe6a978576c967a51a02"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/create.snbt_merged"
+hash = "13e4e1007a67607e4030bf5ae1b99297615240188ea59934ea0647e8c9cb95e3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/deeper_and_darker.snbt_merged"
+hash = "6dd6a9936d60cca1efd6061274225a1d82b0fcea9e11d3e783347dee344cbb05"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/draconic_evolution.snbt_merged"
+hash = "f5da8a71008f3f2cf31ca7f036dc267962c06b03220683a48e0163d7728de86a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "dd8ff8a3a34323d72a8d967bf4cdfe21e786642421380a95257ad746cc888d7d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/eternal_starlight.snbt_merged"
+hash = "00c6398f0810c2f9315661ab23741133e753955b17153bea934d9a2f459518cc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/evilcraft.snbt_merged"
+hash = "bc01a0aad35e8fd448413f0a2679538f013113194acc186d5c0554ffdb911b57"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/extended__advanced_ae.snbt_merged"
+hash = "57495d3d4c55e32e534b5af918b33a374e684fe17743d10caa34e2001ed412c1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/extreme_reactors.snbt_merged"
+hash = "7046f9231ff89ad6a2001b15e26e9c750830ad3fafb222b79a5a3cda1c5c9d45"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/food_and_farming.snbt_merged"
+hash = "d71c3187c40b53f8e16bd0e5544ae995e4f5d9feea9ffde2d49ce6e3dcd4ba0b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/forbidden__arcanus.snbt_merged"
+hash = "72ec69762c8bb5990f9f2e26ed2d528447f5ae83e3c7edb4af0f7050dbe62bcb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/generators.snbt_merged"
+hash = "f54aa1f72554cb7000b0852b869d54a83a365c9d2bdacdc74294e6206f4b2f0a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/hostile_neural_networks.snbt_merged"
+hash = "e22f8ffc0092dd96155e09edc3626fb12bb4107c93d9f22ad0b9dfa06b05851f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/ice__fire.snbt_merged"
+hash = "99528450496bfe4cc467925107e034f7251daa86cfb1051ea4e985700682c99b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/immersive_engineering.snbt_merged"
+hash = "a3d94437810124e43eb6eb7ca0c8d367e773b352ceb5a21bafe288542019a367"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/industrial_foregoing.snbt_merged"
+hash = "9276297071428bc88e508411285c23473a7119b105b608b867386875191e0207"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/integrated_dynamics.snbt_merged"
+hash = "1e4fb49d6cad9a2084308e9772da235d3fc7d880857580122da424eb0398c7b3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "6ead598559ffd5a23923f40d6e8b32b409e5e9a608fec09d3281adb27c5dc2d7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/justdirethings.snbt_merged"
+hash = "dfdc035b6958950d2ad53f604a4907a4dc1ae6e6c22aedf5e2ea88c29f81a8e7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/mahou_tsukai.snbt_merged"
+hash = "2063b8fc680a5d5e8b605159ada7a19ea86c1b1af0b70f02ad82043c186cafcb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/mainquestline_part_1.snbt_merged"
+hash = "f6aa42a3104831b33d55728c9c20f9702f5ed7eea7bc7a7f392cd45d0b8c0a49"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/mekanism.snbt_merged"
+hash = "97816d29486e384aee0f1721b60717aec025ad9f7e366f9cf1aa122e4be3cc97"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/mekanism_reactors.snbt_merged"
+hash = "0f72b612e1d01fb73fca8083bcbb98fd555e9ad0b3ab3bb51a3b716749cb3412"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/mi_digital.snbt_merged"
+hash = "37a72d564dd6b437231f7f44ee9c9be5146060183f7c8cdd659f668534401d3a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/mi_electric.snbt_merged"
+hash = "ee5d1c456b543352fe9b0d1842a3061524c5b951139c48c8d55667598f250517"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/mi_endgame.snbt_merged"
+hash = "3daf4d8dc9bcdb749a6a4a490fd888b464cc649947ebd728618d7a0807302746"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/mi_steam.snbt_merged"
+hash = "72e2a5c339795bd455a88a77e2ec6d0cf8d4ddad0777ae2dabb5e7fee40195d6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/modular_router.snbt_merged"
+hash = "5ae500f7d8bfe11da7230969e43a63fbeb3e6d065e56ffacc8c741ac1dda303b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/natures_aura.snbt_merged"
+hash = "e336c9d6b4584181e9bca04664b98abc78c7cf6ac90bcdc77dc841e39673a337"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/occultism.snbt_merged"
+hash = "ebaa9dc8191fcb2c58368b92e9f77d8cfb1387cfb2d727e924ab2f7e146bdabd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/oritech.snbt_merged"
+hash = "e26f2b4bd813f8cd4673c819e6f7d31aff29dd81aafe11d9ae2f59c91d7362aa"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/pneumaticcraft.snbt_merged"
+hash = "901da71fc2b83e7b69a5683eca46dcf8f89f2f80d2549ab7214d27371d181cb6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/powah.snbt_merged"
+hash = "caaacc496cbfd31893fcf91b9bc35331354953e2243f764dc1bb7886156e25db"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/productive_bees.snbt_merged"
+hash = "f436b5a924282a62a519326c99465f88bf539cc8a97ef989f625fa2d7a3ba4f9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/productive_trees.snbt_merged"
+hash = "fc712cfb3bcb2ded91752a2be9d791ec7a0ec789a9992cfbb7cd94f29fd6ea74"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/pylons.snbt_merged"
+hash = "db94194b64f963da0212030e89456043bbc315fb5ee824992895d09da6a6888d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/railcraft.snbt_merged"
+hash = "f9261826fcbd8612caa9a3a4b124cf81bb25de10fae91c5e5bbfe70a82e46140"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/refined_storage.snbt_merged"
+hash = "500c7412e1086fa760f205ffd1ed20140bcebf84a2b87aba3fc418ae41c2cf8d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/relics.snbt_merged"
+hash = "69f385fc18f15bb996efa777359945a98213d0c1f93beca1a56c4170cc328a27"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/silent_gear.snbt_merged"
+hash = "d153b8ce7f12dce2623e94962e24e1d0ff749c5112a0682a953fca2d8c0a2288"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/storage.snbt_merged"
+hash = "85d7568ba72ff1fdfc3b5aa46deda281f1e15ab0c1e2062299051bb791bf7a9b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/theurgy.snbt_merged"
+hash = "a9e040cdf0e9a3ab2aa0c4166e52953d33ff07aaa925cc74828522c21166b8ee"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/tips_and_tricks.snbt_merged"
+hash = "c9ba9c45221d272493e7276860c3d2f9d110af10e161305b08ed9474d301d5a2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/twilight_forest.snbt_merged"
+hash = "f66c0e0545ffd9453bad8f71d7e60afc78cd2cd4c34f8e9ede38e2c6513c4cff"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/undergarden.snbt_merged"
+hash = "46bd5934a9ffab9207e2d3c8e0866ecb26536643e235e1f8e9cdc684f9c3b49c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/welcome.snbt_merged"
+hash = "97bf09b2708c913e296437fe1642970a996bdf9a58d63c60acd566093e416f1a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/chapters/xycraft.snbt_merged"
+hash = "b2da85892548c6c57410d3275e7c21bab5a062fcdbd62e92c932a7a61e9b3bc4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/file.snbt_merged"
+hash = "b657ff7d13ecc9c1ffc83500ea9f0f4b2027a1b079146a10991faa5460c1fd06"
+
+[[files]]
+file = "config/ftbquests/quests/lang/id_id/reward_table.snbt_merged"
+hash = "3d399a4e0bd445c186264f07fa2dbc33483fa6b41798b4f4f089c1175c96a53e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it.snbt"
+hash = "f56b1b30723b38efc12fdb50f91635f5095385169eca8ba4a9575fc689f9b55c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapter.snbt_merged"
+hash = "b3d0cf10447d2d34244f14c4d68e015692f44e47aea3f3e404f17e767914653a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapter_group.snbt_merged"
+hash = "ea605e34573767f2897e56972b9f4553e03065a2865ed82fd627331f7321dbb2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "a82e32ed34685a9a9ee028a6fddb56283cd171e774eab0b1808a75eac4be7ef6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/allthemodium.snbt_merged"
+hash = "706c499cd48643cdf02d40e8394e59a5e362973a08d525154babc9ab0eed3086"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/apotheosis_2.snbt_merged"
+hash = "39a45e6f7e75f8772a995d1cbfbf5832a04519ffb61d042f5ddb25ea20e4d7f9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/apotheosis_gear.snbt_merged"
+hash = "79ba7bfec567503fcad4a6a7cdc5e170ca7e6ede8857001fe7bdeaeb83c2112f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/apothic_enchanting.snbt_merged"
+hash = "c1bfcec5e68327496b7366dbe3e4be7b1fc914b9f1612d57a5a3a4f117014281"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/applied_energistics_2.snbt_merged"
+hash = "f4a2106a136108bf49dab031ae32d77fe7d4a54dbdcb13847428159f852aae7c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/ars_nouveau.snbt_merged"
+hash = "cff74576a1d9490aff3fc6aa0ad2cc95fef61fad50975dcfd3dbdbb675e4f822"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/artifacts.snbt_merged"
+hash = "1866f8d922f4436a0cb989416404015f04f02287f0a021a7a56d7d08eb700c78"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/basic_armor.snbt_merged"
+hash = "17a9c792108d06e0c5dd98be31619346262555dfeb8744ec163ca08c00acd066"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/basic_logistics.snbt_merged"
+hash = "ede89be0d3602f9a76493033c5fb981dff22bc5897fff543fca3896ffd2c9e3e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/basic_power.snbt_merged"
+hash = "3f693e18630ceae85992b44bfcac2e62ea876d959103537740c5b92f99270fae"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/basic_tools.snbt_merged"
+hash = "c8f7d33867439fbd0024e8faa5e7468f7417f62abc492e0d3a829475bb836985"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/bounty_board.snbt_merged"
+hash = "62ef16dcd3245ea4af9fb47a67cc0513ee52eefd93b4eb1505fe0d6ad324a9ef"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/building_tips.snbt_merged"
+hash = "820c64e91f512225d3b2818f8f952cfb713b9890c6681e76ee527b3d46e9e843"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/bumblezone.snbt_merged"
+hash = "b4d7eb2cafc5aae37b46089bad21b15670be2c80b908d68272a251ac57237221"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/cataclysm.snbt_merged"
+hash = "63bdb73c1993d5e8557838a9705bb08eff4cef801f137b53ed4be4100d67847e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/chapter_2_the_star.snbt_merged"
+hash = "d21694751211c9048c8eced3f82b989957e1b6d1f1b5e1f0ebdf82bd51d81219"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/create.snbt_merged"
+hash = "61cd6ccd1b4932bf8afc80779949abf12801d1a7527e35d5bfda2afeabb53647"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/deeper_and_darker.snbt_merged"
+hash = "80764cf42295dc4b02fc000a96b6483c7904368163c865fa797ee8fa6e83bd88"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/draconic_evolution.snbt_merged"
+hash = "598231067b6a1cb07f82592bbf88370a8d0e62adbae53a3ab70cad951a3bbc86"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "79a322b4d500d0d73f7276f463a733041b92466dc608e3b4a7645608017f1073"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/eternal_starlight.snbt_merged"
+hash = "ce8e6bc2c93272cc5166a1aa870fb1de44919cd38c6edb5d6cc568818cfb266f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/evilcraft.snbt_merged"
+hash = "7eee318b3c51e0a73b956c356e04491684eb3d0aa8e03cbe965a4784ee77fdda"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/extended__advanced_ae.snbt_merged"
+hash = "c448ff488aaee0892670450de1ef3496c196d260bff111621453e0690b26eac5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/extreme_reactors.snbt_merged"
+hash = "505dad590cabc40ebb86a3ec02bdcf2cdfb2699d2daeb130cd819efff24459a1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/food_and_farming.snbt_merged"
+hash = "636a39958e7506596267e2e1c14288f492d4d488c4923c5b0684840abc1a5c4e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/forbidden__arcanus.snbt_merged"
+hash = "a254962ce74477de6a82d8de8933336ccfb0f9bb609cf7d765c4aba54e205337"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/generators.snbt_merged"
+hash = "24667849b450eaa4a29891fc9df6543e981cc7ac4522acdb3488d825c2dc7552"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/hostile_neural_networks.snbt_merged"
+hash = "7245fc572f6c7d1b39dcec72df5dc28caf8db483cfcb08e6d57d2ef85fd73eff"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/ice__fire.snbt_merged"
+hash = "2fe5a0a5fa115d5aef9ecdfb4786acb1e8ca648f9bbb354c648201b4c3e3ba3b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/immersive_engineering.snbt_merged"
+hash = "b4dc8332685c9039f5ad2ad8f9f0028b5d26ebb0d8a6ce17d896b9dfb26dd7ee"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/industrial_foregoing.snbt_merged"
+hash = "2cb483302e9b3c1017d8a77c04f336183e49ed65abb8bed674a16cbed0e4faf8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/integrated_dynamics.snbt_merged"
+hash = "1c17964d3ba77ae1c18413e04ef7df9234e9484004d297aeb230c3b152b8c733"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "1392d5ba51c0ee15fc9d6cfa609c878b5b2611c48fa272be84b74b09309e37d3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/justdirethings.snbt_merged"
+hash = "d49ecd11dee9c8e767ac40465c6d212794dca5936367b75ec2bbac192dbe7083"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/mahou_tsukai.snbt_merged"
+hash = "15ec499722e9e1616c5b783db170cf5120a9c2b68ab90c5fbc85380670d3d622"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/mainquestline_part_1.snbt_merged"
+hash = "37f79663957b70d1ee64bcbc805457d9645763840b0f8eac327a84120d4d9f1e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/mekanism.snbt_merged"
+hash = "8817f6635ab085dda085efe35ce89147530f4acfca503057ead5bd0bf9837f65"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/mekanism_reactors.snbt_merged"
+hash = "2da0b80034416a7176a48e82e41b1751dff06af8c587aed9faa83a2d1569dde5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/mi_digital.snbt_merged"
+hash = "bed56b4b55b915861fd6b96d2d2643e62eadc3ac285102afa40b27b6160f598e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/mi_electric.snbt_merged"
+hash = "fb976a561303ff2f0f356829120edc8a077793eb2af00f0288c39e74456e6929"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/mi_endgame.snbt_merged"
+hash = "97e4304ea95ed0072630895934921a38f297e43521a545ea95e3d7292da01a3f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/mi_steam.snbt_merged"
+hash = "23d27dc8f2c51caba8db9671df908fc5fb4f6908e2aee4c2a74347ce7d1ba9a6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/modular_router.snbt_merged"
+hash = "8bda1be3232d21a28cd097f172803fc79d7fa98ed98ca33fc4500acfd2c1feed"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/natures_aura.snbt_merged"
+hash = "d725e21edbd6ff6cfcdd2524107062fb2c512f4b983f2f5bc545a42b4cc450c7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/occultism.snbt_merged"
+hash = "a810369370dae371351f1913f4a6cace2386f2ebcb0e3853183d2fa2bdbdc3af"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/oritech.snbt_merged"
+hash = "0f0c461e3aa76a913d5f2af88804027631848383cff44f77683807f414e0d60a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/pneumaticcraft.snbt_merged"
+hash = "5ee85b15ab28972705e5fe73d93fde66b2c48301bad7ad79a180f691735e8f6c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/powah.snbt_merged"
+hash = "7e7557edf7cbed1edf0c05a8e7b8aa03bec8cc751ec9302b1d50f90c35b1c79a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/productive_bees.snbt_merged"
+hash = "18cff434ccbda8e6cfceb4ba6202622eb23a9d3a5463298b613690fbcf2ae526"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/productive_trees.snbt_merged"
+hash = "370c214162a25711948cc267e2ac45156fc37c6f65e8278536133bbbaf9923bb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/pylons.snbt_merged"
+hash = "2e4787b6055ff80f7d9a9745b082a75f44b78d10f816ec9fa9889ed0b456c33c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/railcraft.snbt_merged"
+hash = "7c2d6207bd76f7041510a462f502b0240e3e000de12bdcd49f39c3c98f7457f3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/refined_storage.snbt_merged"
+hash = "e32a0d56e9f9579a4607a770bc743ded4564e1836eb380e5d2ea26f07627fd8f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/relics.snbt_merged"
+hash = "3696e05f31996eabdf3111d54eebd173efd29f9316023c963a0285c77b58e344"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/silent_gear.snbt_merged"
+hash = "a95c187801cd722598b43e4e4c03ef9724e7fa096372e6717bb45f07395158ce"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/storage.snbt_merged"
+hash = "aaa6ffc64788d450a07d34ff82b0925334977e77c86fa26a05aa50da4934cd1b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/theurgy.snbt_merged"
+hash = "03a4031cd22fa50c0a1dc15178db8968c4bbff4f16d55adbd615de61a8454463"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/tips_and_tricks.snbt_merged"
+hash = "a627349d3610836284466d91a107012be037e61338971bcd548c69ee156ece45"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/twilight_forest.snbt_merged"
+hash = "08ff35eb154c358581a65bf11e42438516404fbeb8417d2a1d3fa8766fe8b2c0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/undergarden.snbt_merged"
+hash = "ba30e6d2beff439aff9fdb3ef459ee0468651635cfe8633973be8b7fcc89579d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/welcome.snbt_merged"
+hash = "00a668ab764db2c1786304eaf4bebc7b5f55c032f43de74a3c25b631c49cc4ec"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/chapters/xycraft.snbt_merged"
+hash = "4f12ab9c14a7944b714de3adfcc26603ba1c5497c8e89cf44932bb8f4a2506db"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/file.snbt_merged"
+hash = "b657ff7d13ecc9c1ffc83500ea9f0f4b2027a1b079146a10991faa5460c1fd06"
+
+[[files]]
+file = "config/ftbquests/quests/lang/it_it/reward_table.snbt_merged"
+hash = "d578c52550f746545450c6296a62ce3356fa0f981d533b1acfa12d141c4b5d55"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp.snbt"
+hash = "1f8c73b4542b9338fa4538202c05fab07aa480777731a51ad1482a41192e2dde"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapter.snbt_merged"
+hash = "646ab61d9ef5cea8dd36329295f2e737b15f55ea7da4a9776765b56471b61a09"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapter_group.snbt_merged"
+hash = "b36777a1dbeb7491659c46a6401fc810598b5250970a491dcf70fadcef4babc0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "2a076cf04e9864cf2f7cb1a50fc415873a73374dbad238f62eb98ede420831b5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/allthemodium.snbt_merged"
+hash = "d821dada665e25482bd6b9fd3fa5ad5ad9f8414a66f74c0190bac33ab150f737"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/apotheosis_2.snbt_merged"
+hash = "1de3df5828515a04212789560d1b6fbbe09182ba2fc29954044869db587a7fdf"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/apothic_enchanting.snbt_merged"
+hash = "0d3582809410ce88ae3b5d3a45b18a7afee4a01a332c141ea4d0827688785618"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/applied_energistics_2.snbt_merged"
+hash = "a88e7b525c9edf5a92a50a745eaa5e5b73440719ae8744cde531a1434e9d65c3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/ars_nouveau.snbt_merged"
+hash = "b1a9aa2fcbd6cad3cdb42f097481fa63733f730892057a3d7b6017e7b0a59cde"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/artifacts.snbt_merged"
+hash = "cb21080e77204a843f2ad85beb87461cb36fa567d0676da045e0f38238ca5257"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/basic_armor.snbt_merged"
+hash = "b67cea27bbf1f070d12e106dd842ffc1956e1a19d0229165d11e3e4260b5ecdb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/basic_logistics.snbt_merged"
+hash = "daf6e1e0ec14b34a269d90b2d779872320eca3e786d8716874147c84059bb36d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/basic_power.snbt_merged"
+hash = "bfa57afe6c35c4d69f1a584316d2d330a0458f43b9bddf43708cc0fc5ceb95b8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/basic_tools.snbt_merged"
+hash = "0f82e569c44c5abf8172d78de7316528fab5c305c6e1a35fff529b8e75ded4ad"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/bounty_board.snbt_merged"
+hash = "8bdf60a24ddcb5131024b3036a637f8489e2cc4ce0178205fa476ffff996a2d6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/building_tips.snbt_merged"
+hash = "df8d0a757157cbcfeca80338c3baf75a2bd72f9d01ebdd248e804cf0961c53ea"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/bumblezone.snbt_merged"
+hash = "aad668883db6716a5d4fc9b03690f2b4e2d3e6fdd35d29cf46db2b08f2f6f273"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/cataclysm.snbt_merged"
+hash = "549f127258b37fcf061c40b8c9114004ddf2bf191bb03d5c691ccbaed60e693f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/chapter_2_the_star.snbt_merged"
+hash = "d81193afb7c563cd87cc302dd15aeb1a8e7d493f119af5f2288585bf43765920"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/create.snbt_merged"
+hash = "3c161dc229ebbe2b24ca252762665b878149f73bccb8c6f21e7e4120c04eb101"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "91ee02febd06b1102b6ebf36349e53574fd101657564892ad3cf1fe6f6179f5d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/eternal_starlight.snbt_merged"
+hash = "075d0751ebefe0ec7afe9dd473cc54f73e846a5a26cc6c1ea1254b46ceb32779"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/evilcraft.snbt_merged"
+hash = "4fa32d144157fd98bfed3bc1c5e447362e774182df9a91fa582d3fc2f955832c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/extreme_reactors.snbt_merged"
+hash = "c76c6b57823674f5afe1e698bdb5a15d73d26ce75445cdf26cfd62dd123802fc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/food_and_farming.snbt_merged"
+hash = "0834e7c9541d34423f719fe8bbbcae93bf6d040488cf898423229fc4cdb2b1ab"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/forbidden__arcanus.snbt_merged"
+hash = "957420098a3b44038bb708f716cedf8bd6a76ceccdc46eb8f531ec9a3e1d71ee"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/generators.snbt_merged"
+hash = "1aa5792b4669a9ffcc8d42390db0aeb070ae32ad6ed731553e2489a0bee60bfb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/hostile_neural_networks.snbt_merged"
+hash = "e462650c8c82ef8c2078b9f8f6ae068a4813fd0d6810b18b2bd5561a4d14222e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/ice__fire.snbt_merged"
+hash = "05c764cd99ed34f7a50cd99d93caf39ca991e4bccf34029a02f852d909ad9e2d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/immersive_engineering.snbt_merged"
+hash = "0e7b4c586d71f22fa63b192ec8fe27ad82b34547b4e968392c310a09d93af61c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/industrial_foregoing.snbt_merged"
+hash = "d9ff08cd3a99eca1d088928bdbcc42e265f286990140de7b4e2a00683b726670"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/integrated_dynamics.snbt_merged"
+hash = "ef82b597cadfdbe339516ba7dc11109c12a272d30cd40ade90e7438ffaf121b4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "8e9aaaee266d5e4de0d98a03e0c0de0106481a9b4186e772fcb5b574aa002b97"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/justdirethings.snbt_merged"
+hash = "0fde984184103708b1b362d4461f0c42adda48df237bf84d6334a21a8e2a225a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/mahou_tsukai.snbt_merged"
+hash = "270d3e43292b8a7eb71b7bf51d67bd2fded3583e46ce34bd57d9eed4a089be37"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/mainquestline_part_1.snbt_merged"
+hash = "e9cb422426080b0a880604fa5de628ca2cab5fad2a3bf4636224b7be4e040710"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/mekanism.snbt_merged"
+hash = "078db8c1073c786678bd04214e8494c2677e04269a3b0ba6c95b3dcf3aa3b8f0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/mekanism_reactors.snbt_merged"
+hash = "a36a631bab14841d62d455306a532f2bd073167d4df9944cde49965782ae7483"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/modular_router.snbt_merged"
+hash = "e268d62769b4f1b6bda13aea473978abdc9a14a3ab79318acf6ca2e3aa3ea0af"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/natures_aura.snbt_merged"
+hash = "ceadc8e51387f36d7da8efd3c498b6ded6ccf7850b34e664625a424437c7c701"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/occultism.snbt_merged"
+hash = "70e75efdee79a19590bb57bb42481cc5f1adeebfc6ff5ea93d10e60d68606cd8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/oritech.snbt_merged"
+hash = "ed5ce221f477f1e04dd8c909530859af3757c462a72d9693c4b13b23b4734446"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/pneumaticcraft.snbt_merged"
+hash = "5b3b5b1b1062f50bdc6750dd2e4a9759b1ee1b08f1bdaa43d79884c48b910042"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/powah.snbt_merged"
+hash = "171f35a19c097efe2cad14e93bc410abececd35f80db924b716694aefb90b1fa"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/productive_bees.snbt_merged"
+hash = "8c47428f7cc1e4e699e0f94566aa63240c78fd8d71c75543938dbe1c06532a47"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/productive_trees.snbt_merged"
+hash = "eb1a72fa2ffb25d8b3fbc4f26df248e13d6def8dfd089b13c9c070fbaf60ba88"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/pylons.snbt_merged"
+hash = "fc87669ec788c62465df4303d08aa42f4e9ed5e4e7fe4ddb67679916703c74f3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/railcraft.snbt_merged"
+hash = "a2b4548d603c8faded2f39ebdee9f82b1d79c0bb42d7b16a5849544cb0ba16b0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/relics.snbt_merged"
+hash = "48b755c39d48a129c6fa2e1b36b7e28346900f640baeac45d861926144ffdc59"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/rust_free_and_oiled.snbt_merged"
+hash = "1afc9942e83a374016695bdc598a214e15784458f5b37cdc86e77e6b5e6a728a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/silent_gear.snbt_merged"
+hash = "98682e5cbb86c0f8ca9c1420d3a967ff5ee9ab1ed822672bdbab1d933064638a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/steam_age.snbt_merged"
+hash = "907a580b11a55689869f8db5459add86524ede9effb7fe5ff05a3b5e3ffd7bf4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/storage.snbt_merged"
+hash = "ef334911ff760f9614fbb90bb6a5b94a52f08d0b1ddc43c4db415be3d0e9635a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/the_electric_age.snbt_merged"
+hash = "7786047edbccaf6bb8d0483c8986d7923078edd1f3a51c2d4c16399df97b035d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/theurgy.snbt_merged"
+hash = "7f2cd9fe9b6a37d66d100c06355211c8ac24b4e16a868f4066f6eafa24c58211"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/tips_and_tricks.snbt_merged"
+hash = "6db7b214bb9559f87789e503097c13dc6779b940bc7d2d86114cd57c8abfff2a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/twilight_forest.snbt_merged"
+hash = "1d60ca7fc56f1220627ba786403a4051ccc4c09a10c62d6eb60d15e5d85b482f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/undergarden.snbt_merged"
+hash = "fa1e4649934a62de6c97893f6101165f36930a5429e1337989d296a7b069851f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/welcome.snbt_merged"
+hash = "0e3491e25abd28dec56fba105c82ebf09adedfa49404377d8f5c93ce667c6265"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/chapters/xycraft.snbt_merged"
+hash = "40c26ff4cf47fb85554ad64abc3aae13ab63d141ff44896930c6a9c56f68ec34"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/file.snbt_merged"
+hash = "45f6e2392554dee375c09f7941b4be99765cf2a931e317f920ab8be2d59fd85e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ja_jp/reward_table.snbt_merged"
+hash = "6e7e44c43165752805e5e21d4e89e1b31e4d5f0dfbcb0a26835b468d04d4d7fd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr.snbt"
+hash = "ae484346a4e41934ad4d8d5d70472df7460926b20bd3a2d1539aa6bad4d74b4e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapter.snbt_merged"
+hash = "ad223f1ddd670eba70ded58e7ee63de10a11ad9a7985b28e034bcbbda2e9578a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapter_group.snbt_merged"
+hash = "51cd474395d26fa5275ee5760d9b3c827d6ddf155a8c658655cd54eb873a01b8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "2cfd3b375c1387ae92321f960da4e28b3ec4a1b9ce21d0773d9d7a4a711343f0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/allthemodium.snbt_merged"
+hash = "ef7f34dca010e6e9ee0c981afb22a78b2479f276dbe3636fc3dbba9db95a7783"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_2.snbt_merged"
+hash = "86abdf5711690b2ba744cec69714adf4e295d758662802cda503f141c16d9563"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/apothic_enchanting.snbt_merged"
+hash = "72376d1a7714b8bd3a36284914d657c6cfa6a48540cfc8889351a8f2fbbee424"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/applied_energistics_2.snbt_merged"
+hash = "b9765805d9420c64c32bb867a3b9f698f72716f5fe57114954dfaffc739e8379"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/ars_nouveau.snbt_merged"
+hash = "05ee225fbaf231fbda671a247b1ab4a018923954ec8558d1c97cedc97710cdc6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/artifacts.snbt_merged"
+hash = "a660537b7e8e0034f4cb4f253e43789b7aa42348c73eb80839ce8702ebd5ad75"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/basic_armor.snbt_merged"
+hash = "00257059d799cfc9ef32bbdfe46c579ee146369505b6e350884d2fbff2ed6720"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/basic_logistics.snbt_merged"
+hash = "4945c17a696b267559da1f30998509f0b8ee6a690e7e0b42ab95f8de1ce82e2b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/basic_power.snbt_merged"
+hash = "e99a46c0dc34b08d8817873e47cfb97af717648abaabb58c44891e44a6aec758"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/basic_tools.snbt_merged"
+hash = "01900d718d4c5a5832f25d8092fb02ef440bae75effb34b716240e6b784c14a3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/bounty_board.snbt_merged"
+hash = "90c7c6623dfe49313a2134e2498895ae0c222d5541aa7751dd7657e527d68a9d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/building_tips.snbt_merged"
+hash = "11627a75ae1d812a9a1fb625038f610e4aa72bc74bfd010f21d014bd4055c1d3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/bumblezone.snbt_merged"
+hash = "68518e283109a333e93253e28be45f7a95dd002580478a062f3617e34573fcd6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/cataclysm.snbt_merged"
+hash = "a54748ffd8d057ba6b164c8820004119e94f179710e7383d85106678ea1aa931"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/chapter_2_the_star.snbt_merged"
+hash = "7532dc741bb03acb86b621a904b84bddea14536de702b71553c2288d8416e9d8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/create.snbt_merged"
+hash = "5c5180e7819f65afd67e249a87001e3ffe18c6850c2d603a6674a829f7414774"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "f84869c8e014e62ed06026bdd3ce31deaa4d1bac103b120ba4e720ba1e73e8bb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/eternal_starlight.snbt_merged"
+hash = "54c695e368e685ca7edbfcef8237444c75a8f2938b967c9730bac7e9fdd6e0fa"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/evilcraft.snbt_merged"
+hash = "57495ff553eceed80102daec4cc782e51e78c18ea61c7c3eba260a69ffe27aaf"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/extreme_reactors.snbt_merged"
+hash = "9c54e7777638b7753452edd7100c84c70c4dd7ed1938cc13558cd9fbeebffc11"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/food_and_farming.snbt_merged"
+hash = "22e3229b3ba8c222aefb6bb57c096b6bc8333eeb5518c28f01c22d81610d728e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/forbidden__arcanus.snbt_merged"
+hash = "f56dc1028ea4d07aa88affe684405410084cad0f6bc7d87ef698d4d2e0e36978"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/generators.snbt_merged"
+hash = "c561655f5ddf4aaebb31e466715890e82380b295e2bcf4564cae0f967db6f03f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/hostile_neural_networks.snbt_merged"
+hash = "fffa962122b6f3652c402788e9f11dcf58c23c2bce578eac85892f91c2da356f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/immersive_engineering.snbt_merged"
+hash = "e5c40fb7aeeb55572dd7af15f8108e5ff3280f0fe0a8280270dbb5e8159bb59f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt_merged"
+hash = "0912e02c265f2513f9fc966255f9e19862b211adf382f64e37c81e473e4b8be4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/integrated_dynamics.snbt_merged"
+hash = "6d0a1e04e39a774d4d89b604336e5699a4984fd555c931a4de9b49f9784d5205"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "6b03c1c3dc7b54637e43aee27797a1367e170f4f8f0fabb45138f75b3d81ffcc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/justdirethings.snbt_merged"
+hash = "88a5b9300d76457cdf462b2cf983f424fce35159555adb492c482593b92a6f77"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/mahou_tsukai.snbt_merged"
+hash = "fa0e0c22ce5f8bf9d29d267f88f3fce4262c34d276d85f9aa2d224308fd1d762"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/mainquestline_part_1.snbt_merged"
+hash = "55068b27f1f0892904251b8a05fdb3add2b8d2bf03331498f822605ee6b6c134"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/mekanism.snbt_merged"
+hash = "5a4fd4288a0d6c6e08388d0f51d11c6910bfb590a58544bed2f0ebe8b9f62b82"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/mekanism_reactors.snbt_merged"
+hash = "cec7fe94872bf546b8a66bcbc9eb1d610740027124566fa5171e2ba33a028aa2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/modular_router.snbt_merged"
+hash = "bfd51e0d1e746b8e94147ca56f8a467e37ee19294d0652abbabba00ad73ae7f8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/natures_aura.snbt_merged"
+hash = "7a3f03b6b6b8a5760ed9f46b00b251ee6d5c3df5a9d97cd82611b90671dc6d28"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/occultism.snbt_merged"
+hash = "74a67b84da06ff3f783e63b631080a05393b2d95d07e786b3e66f94095bdb927"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/pneumaticcraft.snbt_merged"
+hash = "6fa45e42f0d6ac11810596d165fc870c7705d0c89d708311246ee56523b8f210"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/powah.snbt_merged"
+hash = "f09ce7234d450deb987c8503f479abe059439c1e16740b592a06bf8b59c09daa"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/productive_bees.snbt_merged"
+hash = "1bdb3fe0139aff11faa63f7e4de66be7815299d5ab57734ab1e6c7b5577d5a2e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/productive_trees.snbt_merged"
+hash = "4226e861ab2119482a1472eaceb5cab07b498da0a28f820fd659ebff020808e1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/pylons.snbt_merged"
+hash = "de50a36dc6f40f9e8724cf7ccb3e23eab010ab4d163f0982ef85c2e1650bf519"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/railcraft.snbt_merged"
+hash = "d363626fbfd35311150fa175a17c0bf762b050095d4d352dc7d2769e223da24a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/relics.snbt_merged"
+hash = "b8fed03af07984fa853cad86ae3f73458597209d433b664b3ab9702645e358c0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/rust_free_and_oiled.snbt_merged"
+hash = "422aa0c42505cc07e22adbce040860da80b50292b0c9f12ed73e421c2f845cb7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/silent_gear.snbt_merged"
+hash = "1adf75aa0351319576eea4a7d72acd08f26a9aec23adfadfa3914540bef44517"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/steam_age.snbt_merged"
+hash = "07c86615e18c1ca354cbccc4e6a9e87794290a1a3945c2bec0b2ffa196b0fd1b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/storage.snbt_merged"
+hash = "0d71dd81b1c09bde26710edcc92f7067e4f79c8202c8d614091485e1b8296ef1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/the_electric_age.snbt_merged"
+hash = "a87f2062d72066bac68092ae9b4434560f2474c8c063b0b3d6a7419183d0d948"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/theurgy.snbt_merged"
+hash = "5ed1f3f429f8aebebfe1889afd7b61e6a0ee36c3ae10d979e1d2e37240979b3a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/tips_and_tricks.snbt_merged"
+hash = "829c7c246986bdc4525f8a2b6b9a1d0b0e7c71c0d04bc7e52c137ed15af3a9dc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/twilight_forest.snbt_merged"
+hash = "0450bd825af17acf65eefa0cdd6273cc82ab189086fe7ff5a70b3d0c28f071a5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/undergarden.snbt_merged"
+hash = "62d8d25dea68dff68dac81bd4e63bdba8f7364d765ee85a7350bc594a7ee76cf"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/welcome.snbt_merged"
+hash = "0f63f9163f9684f459c1095bd82e3a8824cfaf6c35d8977edc71d4e5fec58704"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/chapters/xycraft.snbt_merged"
+hash = "c07a513b8a24771078a4c1549ce83f1c9c2761290e48b9da8ffeb17c1e358319"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/file.snbt_merged"
+hash = "e7b836feb3819cc1014a1b32f83bdf5c2d3fd9807558b2e923a8762e27f9ac03"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr/reward_table.snbt_merged"
+hash = "6c4b707dba24b5cad37691c8c6e972605a24a9e42ba10868bac9d606b7a37d48"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no.snbt"
+hash = "bfdb5e77ea5ea61d6f86d2560b9f2d8c295594bb7a23562a75cc8f8580d5b2ba"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapter.snbt_merged"
+hash = "09c8d7c868d2a0777aa1574d0bd1328868a82edd611d17379a3f28e22390e432"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapter_group.snbt_merged"
+hash = "6452ac0c5ec712b57405d43fb903e8031ee5c46147bab2f3592bddda322fd414"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/apotheosis_2.snbt_merged"
+hash = "1dbb3b738d134308847693366d99da920d619d5a3b0c477330afe5e92bc496c3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/applied_energistics_2.snbt_merged"
+hash = "72a83eaaf2566c573d9585f1542a750e9a10877ae00a7b1ba91e5c4843116cfc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/ars_nouveau.snbt_merged"
+hash = "fcec6dbd04d1b042fb08c0bf4956ddaac66c0b471681d45b6bf889424fbcdbe8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/basic_power.snbt_merged"
+hash = "5c871866afc09c89dc5d5ede5d24970f2db88e0ec0e0318dcb5443d8c68be910"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/basic_tools.snbt_merged"
+hash = "7979c443ce8b09e17f1348af73183ca76d142fed4f514f3da5018ee7185d5193"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/bounty_board.snbt_merged"
+hash = "f01c81e718c89b81ec6d997e44613ec916dc312d06550e509cfd7643abf8ea61"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/cataclysm.snbt_merged"
+hash = "5dc34b642c58ae9cc3ba5a648846a3b2fcf52948dd73bb5e535bf5deee9aedf3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/create.snbt_merged"
+hash = "5b38e1f8a0a613b6221afdb2d0d7e061a8ad0059fa4af49c0a1eab854d7a391e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "b4e1c6554a3878a26e9622b8abdb696246f4765de6bc112916c051ccf3a44605"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/evilcraft.snbt_merged"
+hash = "1eef5b22a506a70f2d2f87dc6ca2220654c0687fccfcd47d5dda214065b4bcba"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/extreme_reactors.snbt_merged"
+hash = "a74a118ec6138bf9c33944d20269310bff4c4da9cb206f9687f6001c955a8720"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/food_and_farming.snbt_merged"
+hash = "e0605224d92a2c45d8042466914700135b84710082e4d7456f6d19d24fdc5df8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/hostile_neural_networks.snbt_merged"
+hash = "ece9731181a015f39a17801a6d063f605bb0612177dc45647b7c7d5bb3a0cced"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/industrial_foregoing.snbt_merged"
+hash = "a54629e9a8ca98b70b5706000627202506d91754902288caa31522cdb75d82d5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/mainquestline_part_1.snbt_merged"
+hash = "d3837fc868f5f9a8f37ad11e26e0a02b3d21b5c25b5b28a6e69003596888eeb4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/mekanism.snbt_merged"
+hash = "7b39be5ee28c1668b42e67cd56705f778fc0571a8c3dc27c37f9afd21cd5483f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/mekanism_reactors.snbt_merged"
+hash = "925dabf4ba24ca0cffad840daa3483caf63e84e106febbdf4d7181985d6ed81c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/occultism.snbt_merged"
+hash = "358aea67118afc41971c32a84ce9d0593dd545d35e94c834b29dd5c8dea45f4a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/powah.snbt_merged"
+hash = "bac8f6c351bad41d1cbeaeb356182692368f08e0457e3487e56b2e51d1268154"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/productive_bees.snbt_merged"
+hash = "fe0e6ad8f059b7843d88e39445b9c52bd51d87c2bbee697e619b76ed6ff4675f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/silent_gear.snbt_merged"
+hash = "0b2cee1c8c22879501c44d4ba844b0ca122abad530f72de4729a6adf8843d277"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/storage.snbt_merged"
+hash = "c9cb4ac5c8f52ae6fb2c5b12d0d7a3f3ae3e4c519028ccb6b6c882e508231527"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/tips_and_tricks.snbt_merged"
+hash = "e00283f6e46ec4894098e0874f75937202b0f46eb636fccf9b6a1e8e18b9eedc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/twilight_forest.snbt_merged"
+hash = "bd28f8415f07871ea712c546e2b722e45a8a31bf0bb54052006ba4ac017dace9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/nb_no/chapters/welcome.snbt_merged"
+hash = "d514c43f56e67a4a8f0085a44ff5f7b40ba6c1040e54a979c20034068bbfc8ec"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl.snbt"
+hash = "07c573b05742d24164318030b92e2b6ab7b218774106c6aec451a44474e202e5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapter.snbt_merged"
+hash = "2305b5157d4ae29902b20561a6791b7d00cd4b427bdf57e239252f177eb1ea8d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapter_group.snbt_merged"
+hash = "18ba1179958f7f5ffb09c86119b7c2619d627065fcf315abe311f3c00d8f1ee8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "1fb54c9f9b3ab6a9e684ef7a26eb60f44ad76db0c9b4a55dee691340fefdbf10"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/aether.snbt_merged"
+hash = "0783a098429d717470fb15c2b9867c47603e9f48807cc3ef34ada74f308855d2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/allthemodium.snbt_merged"
+hash = "373c920ec2fe3d57a530440a71e7cf4ad9fb2632b406758af4ed7ad8941ff531"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/apotheosis_2.snbt_merged"
+hash = "358ee65da305c02c134cde95faecd1bd32f3798627d0c5ad37b350f3139c595c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/apotheosis_gear.snbt_merged"
+hash = "3dc8b37db02ac6407602771a2ba53a5a614404bff3253b9a0d04b950632a373b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/apothic_enchanting.snbt_merged"
+hash = "f794046286566e2827dc29d8fce35ddd7ac2616dbfcd139c91421ba46fd40d4e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/applied_energistics_2.snbt_merged"
+hash = "e685caf17d09d4b64b5e9f5383cd6bae356eff34a7252ee92c5794fa2efbb55f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/ars_nouveau.snbt_merged"
+hash = "0c32ec3af7af3a43a7264ba9cc82980b69c159ed317eceae177d1434cb75d8e2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/artifacts.snbt_merged"
+hash = "f878777d1f6ffde08d6a4484f296ee9547e9323184b2fe33f306cb3aa063cbde"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/auroral.snbt_merged"
+hash = "a69425119216f460ce5ecd88b06f5f9f69a6770a2a8f5651d2c19b891851d832"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/basic_armor.snbt_merged"
+hash = "7f620225d39830aa08f77cdbe812cc5654ed04e958adf127d99b109b2bd35c1f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/basic_logistics.snbt_merged"
+hash = "d5ed65799376a2f0a039844e84f730e3431352df0e5d98fc0bbcfdadc3e45cb7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/basic_power.snbt_merged"
+hash = "1f30b9eb441e605b558967f569392de44558e342f37a6315c35f80e1bf1a9668"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/basic_tools.snbt_merged"
+hash = "4b670cd955bb1a382a282ad042d356742000bad42c2fdac815edc17d8e01c657"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/bounty_board.snbt_merged"
+hash = "275133a3c75e52be262673f3a3857c56af317f77765d4d76e8b9ddfad25125c2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/building_tips.snbt_merged"
+hash = "ad82108e061979aa217335fcde4e437ed70bd04bb8f985ca121535200a296827"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/bumblezone.snbt_merged"
+hash = "ed1d0b68d00838f1785f0344a683f158fe9f8f258acbc4bac8f98512f5a31c05"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/cataclysm.snbt_merged"
+hash = "45388561d8a87b1eea500c92a36075f29a21ef35fb6aa08f35d1b1d65823ee40"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/chapter_2_the_star.snbt_merged"
+hash = "01bd630a1686c2107ab4ef6c183062b68d0cb7662332d4d3475a67e93b9a6d33"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/create.snbt_merged"
+hash = "db9c8879f4a5e34c03fcfe98c9e97889ed3b548ebfe05db3cc2dc047cba2e4bf"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/create_addons.snbt_merged"
+hash = "69ad8b1a8a23bc1e3d723fb99f43a5356527c17c25955d30c6b8d084aeb80c92"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/deeper_and_darker.snbt_merged"
+hash = "4c3cac3a8c5a73204070e68efa3fd857df683c64f9283c536c36bd80bfc27382"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/draconic_evolution.snbt_merged"
+hash = "d4135adbcdeba378673f19a206abf599121945355e256d76acee5a9af076b3ac"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "da150add268f23fe491c6163f1adab99e4d5157d96ac974a3c9b24d25ee46e74"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/eternal_starlight.snbt_merged"
+hash = "5afb5f60f4c7d7d466ba0a57ebd83fc87c5b2853556c91856e24ace2e897a564"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/evilcraft.snbt_merged"
+hash = "837d440f83df7b24d774152f345acc76472fe0b693822ad887e0205112533300"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/extended__advanced_ae.snbt_merged"
+hash = "39fe0221a62bef4ff81b819e489644fe03e869790a66182c102e78d036c0a3e7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/extreme_reactors.snbt_merged"
+hash = "95ea2f341aa9e898b35815b581496f9fc74e0e5a66cae7676cc0a4c2a30b2067"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/food_and_farming.snbt_merged"
+hash = "848f0c218134a73ee27c82a53ed662b3f82fc7ab69bd72c43b4f5258fef3cca6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/forbidden__arcanus.snbt_merged"
+hash = "2bcc3bcf124869d37b6ea06fff8337d77f937d7c1c2de79e32f99ce43aa075c2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/generators.snbt_merged"
+hash = "4e770bc8155dd1bbb8e6b2fe4398ecfa711501865d01c6c0e89d5b4c829d35d0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/hostile_neural_networks.snbt_merged"
+hash = "d404f593277c3b35e4f4138e52a70ebba7e5920984166c465c4ae502c7284a81"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/ice__fire.snbt_merged"
+hash = "3309fdeee47414df831b25d292b5570d4171ebe077924db1fb6b52fc48635bd6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/immersive_engineering.snbt_merged"
+hash = "d5b50059a6869f976bb6c66cae1948c75062ffa4af50d3d3425c5b772ad629df"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/industrial_foregoing.snbt_merged"
+hash = "6357f64e648c8675ce3676e85a128cbaef259ed9c1276f7301cd4e6c5d2eddfb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/integrated_dynamics.snbt_merged"
+hash = "f322852eedf5568ff583a997720e720cd1901044e975b0cd787c3a6bb153b232"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "73de13311b4264cb55ae9a260fa385176f45e80961450676d3aae7a26665aa02"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/justdirethings.snbt_merged"
+hash = "a485abb0236714e7c61a9f06e18cccb4bcc1beaca3e24c01204755ff6431d3de"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/mahou_tsukai.snbt_merged"
+hash = "70b25684add0e0b3c1e87ab0316f8adc3062ef7545de636b01a81ede7e59085f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/mainquestline_part_1.snbt_merged"
+hash = "6fafd693e7ad6fcf60e6cc5c4bcbd3b65023d3fe82c466d10b94e4292b7d4c0f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/mekanism.snbt_merged"
+hash = "c5d68b83ca72b5b3f36aea687ccb6c478fffade9cf8e172aa56334d50b4a2476"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/mekanism_reactors.snbt_merged"
+hash = "fecffdb6beb47a7a2863297795c2b958b7650a8dc0a14bd5a92f69f0ad936192"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/mi_digital.snbt_merged"
+hash = "4c00fad09f7c0f6a8df0bdb5ec6f98b83a24091a74f33a77e6c10bc79b20568a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/mi_electric.snbt_merged"
+hash = "8ac0cdeab268f9766fb8594c036db97085071bf12ab39802d2551703dc5a37cc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/mi_endgame.snbt_merged"
+hash = "508cedc8f729539695fd9bf1a58445a2ce86a93bd35ba9b53ad688275c8bc428"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/mi_steam.snbt_merged"
+hash = "b58d251b5942548be4727f1b90b2347980804587f2423c5789c48fa1c50086a8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/modular_router.snbt_merged"
+hash = "353ced225fae0b39d7661da000d55fdad878454e0754ce163966837313d026e7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/natures_aura.snbt_merged"
+hash = "a5b3f723a863ad686791b6d5452eb437af92d8e81705352e150ff59c22b49fbd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/neo_vitae.snbt_merged"
+hash = "240cfab2119706bb21c456b36e8ab385d82f0eafb0b38342211cf2a8bc3774eb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/occultism.snbt_merged"
+hash = "d88d3642e853e68569b75d5608d113fd024d2a09e051ca52fb8d011a31dee841"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/oritech.snbt_merged"
+hash = "36dcdabf391355321a8c5acc73d9b30ab6c78134efa242a91a3e036b90b9e30e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/pneumaticcraft.snbt_merged"
+hash = "811986959b54e90df24febe788c9db15e3799eddf964c45e104718f252c04814"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/powah.snbt_merged"
+hash = "a6756d3db2dedad2cb8f022dd4d4c19f8072cba5b5e2dfc8c6d3b386bb359406"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/productive_bees.snbt_merged"
+hash = "03080dae3deb1792dda6189412a6256aeb53786385db49b5138409ea7f0db884"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/productive_trees.snbt_merged"
+hash = "1011eaa47dd934ff6d19f1a22f626e4b596976e7e409165616b21a7a30912ecc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/pylons.snbt_merged"
+hash = "247ba2635379090cc5b4c4457f3eedbf2558bdd0d38518a98a10b433a74d6fe0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/railcraft.snbt_merged"
+hash = "5ce5458fe4bcfe0be9c7d65a5228339c6df748fceaac48f1878caed71198edfb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/refined_storage.snbt_merged"
+hash = "fe5085a8154dbd1f50fa9fdc5e364eef3476103e1a25b4e990ccdad4b6b1664a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/relics.snbt_merged"
+hash = "a57b7ad860ac289c897f7c7adf9014c18baaaf73140408cb647bd2bfc7643541"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/silent_gear.snbt_merged"
+hash = "9070d308fd665cd6711a53f6ad33d89a4d2abf323c3d6851ab8f671e4edee4b9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/storage.snbt_merged"
+hash = "501e051b707dba8d4dbd664d8fe9fdec04558ca6eec018bf4f54be913f1506d0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/theurgy.snbt_merged"
+hash = "de8c0b753b69a835136cdaba1b400eb732606ded337cce14aa89990e76998276"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/tips_and_tricks.snbt_merged"
+hash = "971e373fd90fcba9be13361638f438d185f59ef6c0ae1abe2d118de8790d77c2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/twilight_forest.snbt_merged"
+hash = "8db060a81d40c554fe13e05c0a197ee60d12730948e586aa8331010baba58a8b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/undergarden.snbt_merged"
+hash = "22acee2417f9357731015536ce5092cb285733ee5a6c294bb806fdd6ad52b1ce"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/welcome.snbt_merged"
+hash = "bb89d9e3a159c64f17ea983f964fdec98c52c5601d573141d3ff895aa70a0c5d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/chapters/xycraft.snbt_merged"
+hash = "25159ca6b2b22fa9680c02faa26d2335dd98533182ab482ee6e5de8b247781c4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/file.snbt_merged"
+hash = "45f6e2392554dee375c09f7941b4be99765cf2a931e317f920ab8be2d59fd85e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl/reward_table.snbt_merged"
+hash = "241c9f9d57bab8a9a502f7498b087499b500bd9c68e0f13f9825323db1079d42"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br.snbt"
+hash = "e474d2af596c8bb08534d9307f5e4880d96c68974080d10b86f414fa2954f1e0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapter.snbt_merged"
+hash = "6145e4db4453dd9bf0e833a015f0bfb5da18cd70ea301ed4766782e7c20ba9cf"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapter_group.snbt_merged"
+hash = "e73b32bb06a350da07641e37180a44805ad7f23daf4d7037f1df75cd86a033fc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "05f9ee0f7e42b20174ea733d41ed6dacf9d8b0bf8d74592ddf1fefb50edf6cd8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/aether.snbt_merged"
+hash = "981f280a37bc3149b92332f5ecf801a94f16742f4d6a95e1a5a911066d7f87cc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/allthemodium.snbt_merged"
+hash = "ed9474d6c147960f655d618f039be9f979004c59196ea93c0ce3af5cf49f47f5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/apotheosis_2.snbt_merged"
+hash = "70d909c06e00781e235ee582fa4ed8d1d4a9b09f38f567983365c3989d850096"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/apotheosis_gear.snbt_merged"
+hash = "0e53f080c2d4f46c4cca4ba79f30f9327287ed8233caa849e9fab33da398f581"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/apothic_enchanting.snbt_merged"
+hash = "2907b97a9a8189ffe563f68d095cae22fbfcfa2eb83bd5b61b277b575dc237be"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/applied_energistics_2.snbt_merged"
+hash = "4cb8269c439b593f2e33c15ad3450d6d4546d48d673b7f642ed3bf23dafa6be6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/ars_nouveau.snbt_merged"
+hash = "415243807e5e4a9fae9b29391d50c3126a302b53d88980d94ec4cf23b026ad1b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/artifacts.snbt_merged"
+hash = "b28005a33695f6da06fdc30c0ffdf33342d6c3f9f79509992a69e8d37de060f6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/auroral.snbt_merged"
+hash = "95dab4c0743d49dd82130b9c067b9ad426e652e41d312586aff2ab4448c1d171"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/basic_armor.snbt_merged"
+hash = "d65173548a35fb4a5b8b4fa8eb66a51b06bf45a742f082b05c5f7900a7268e6e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/basic_logistics.snbt_merged"
+hash = "edf9867daa1d3bffc4d96f391fbc021c6ef11ee77558428e91b1896b50763c66"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/basic_power.snbt_merged"
+hash = "4680eb76a2a7d710ed96252ae5cc98c02dee938face16c1a9c5d7d44afe81beb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/basic_tools.snbt_merged"
+hash = "c4ab10173d73ccaa71c7ad9cc84e34ccc7b111e4a7ec297125a45e2d5504a2be"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/bounty_board.snbt_merged"
+hash = "97ca1837df67f7c3fd31e99114f08bcf708fd26af794b50fb025698453242c7a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/building_tips.snbt_merged"
+hash = "830876ee23247003d46609d7a21508397fd103f04c441e175d87bf382954e83d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/bumblezone.snbt_merged"
+hash = "0fa9a95e68eb39153c5a39fb961762357a2cc6e0cfe1f339873ce4925f33ac52"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/cataclysm.snbt_merged"
+hash = "2d53c3907ad249f3b81bfed89bdb5e13773badbc9885c49b3764ffe82a6efb07"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/chapter_2_the_star.snbt_merged"
+hash = "1144785d945e7088d5a14fb3f46471ed1e2e17689aea6604daaa98fe4ab59b36"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/create.snbt_merged"
+hash = "a78301d188833bacddc9a4f0bb2e6b4e1e1224d030828ca7d3e9f42c3e009d6d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/create_addons.snbt_merged"
+hash = "a218130cc52fbc59e2a8d15db1e07f322023a9f45a57cc34ee31b580322ae2d4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/deeper_and_darker.snbt_merged"
+hash = "dd1d8d5b331a9756668cd1cf5e56749e5f108fef89ffea8555254f6a5c28ad16"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/draconic_evolution.snbt_merged"
+hash = "3d9bc7d1301478df754fc6e4836eade26572af9f37a1e46d391387f6a5d3d457"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "cf4f3fe7480e4161c8a990acea7d07e68ec27145b1d6ef1d02ee88225ca483c4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/eternal_starlight.snbt_merged"
+hash = "3ddabd6cd875e3524baea9caf36dc8af21c3fe279d39f62eb05779773669af33"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/evilcraft.snbt_merged"
+hash = "e6622535e3b7d059d18bb1dbd92a0b5d634f55b4ec6ee74363b7f9c3dd3fda01"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/extended__advanced_ae.snbt_merged"
+hash = "25a7646939bb13f0f87f62231e7a1642f33de11c7e42022508656aed63a0fe40"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/extreme_reactors.snbt_merged"
+hash = "b4bb61111f963cedf1710e0bf076338109a056cbd13fac2dc83e26588d8f38b8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/food_and_farming.snbt_merged"
+hash = "1ff093f037f2571c57aea122a4f450ac6ee7bdca2d2a1d3f0d5bdcd027aa7822"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/forbidden__arcanus.snbt_merged"
+hash = "f82cbca090ea51a352b96567636144d643f7e9cedac4def1640f0c68a36651ac"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/generators.snbt_merged"
+hash = "09fa542b154962a41b2443ffc17b88b57b119d62c22b0d41f9c7e780fe3a6ecf"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/hostile_neural_networks.snbt_merged"
+hash = "69daf36dabf45223734d6554453075bf484331c05607012f47a69e7ca34a12a8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/ice__fire.snbt_merged"
+hash = "5ff8a5437401f3fbea5ef65d142f1a037ed5cac1b6551068f59ffe2f605a53e2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/immersive_engineering.snbt_merged"
+hash = "ea8a00aa0f13eb484f97fab2eb426d0277b521b4b941ec42c8b3f770c3b310d6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/industrial_foregoing.snbt_merged"
+hash = "846198d5d2886385c0c3cc165b2b198f36bb87c51000fd6c9e67956de370c4bd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/integrated_dynamics.snbt_merged"
+hash = "4e5dd26ff36ea629c697ffc1a57e283ff77f562772fa4d0d3edad30ebc7a3174"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "bcc6025156c2f75d91b30264cd7ad0d27990b51bba2f437b6d980c5ea0beb415"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/justdirethings.snbt_merged"
+hash = "e04f64b7404362e7278c6d51e69a4eeff97d438a0f62f23b90608b82dc46ecd7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/mahou_tsukai.snbt_merged"
+hash = "4232b491e1c072408e5d349dd7e034c7db6c9dad659c8e5e7a24b2e1755aae4f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/mainquestline_part_1.snbt_merged"
+hash = "24c7d8bd49e3a165755fa403ca9503b48c090c799ee86decb0345d2003d41c68"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/mekanism.snbt_merged"
+hash = "d323bf19b673faa21ff76ac49908667e1a4b25dbdaff582320fce03d2652c211"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/mekanism_reactors.snbt_merged"
+hash = "f415ca9b4db60b620fffd9e49382faca4058fe812e7a66f91db920a622999f66"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/mi_digital.snbt_merged"
+hash = "fdd47e5e28d5aacd5110dbe01d5f011e72cf567390e0cf287fabae96774c6c03"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/mi_electric.snbt_merged"
+hash = "3827e0fbe5ce4a6b641145be7f53fbd2de94ffb8ac18769c3c71bd278dd7d817"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/mi_endgame.snbt_merged"
+hash = "89f698dc0bb535c045269f221b0aef26c72e03e2cb5ee13f3fd1e75b3fd4f34d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/mi_steam.snbt_merged"
+hash = "d32ec9565889d9e3bd7d84c64c5dd7fa21664b6a77104fc9be650c5d96083916"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/modular_router.snbt_merged"
+hash = "2ab04b57c3a0b63bc73d7dfe64b56f3aa8d8afa2ff38993dc10f7567a65f7250"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/natures_aura.snbt_merged"
+hash = "9429cbc2bf04ef950439eeff50e6b286b24852d7c9a181a2ff1c4e2fed217605"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/neo_vitae.snbt_merged"
+hash = "61715266a07c5337627f72c3ecafbf5e2f6ee19d4025143479f983f37ef7abf3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/occultism.snbt_merged"
+hash = "85a35739c8e3ae64177c54cb76a2fe49e8ecb429c7b2afd9893668e27cf45ab7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/oritech.snbt_merged"
+hash = "513934bbed55c42ee3b48bbc91f0528de6b5883c275c4596ffa82bce21ed037e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/pneumaticcraft.snbt_merged"
+hash = "9e12cd045f9c14dbe491277aab151deca354b5591a8054cb7066fea656fae380"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/powah.snbt_merged"
+hash = "5902a009c17e9fdb3ce48769ae1283fccf297ec77e4a37b0230966d3b09723b7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/productive_bees.snbt_merged"
+hash = "fcfacb217e19dcd2b933edcd0673dd138b202b89337f9a6ed26599a0848cffc6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/productive_trees.snbt_merged"
+hash = "aa92ba9220de7baa2268b5a0e62241e3efa673b4d8d7f230ce1aba6b8799e39d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/pylons.snbt_merged"
+hash = "8de519398c5398fa0edf12e21f5fcf4e0396850dcde94f6b8013efe32e367603"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/railcraft.snbt_merged"
+hash = "656ec3240721c6b581b11ac2d84b115a0e8cee9de2a14fd75eec961dd30eb8ae"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/refined_storage.snbt_merged"
+hash = "88b2d332aa914476cf894c01d8243482b27bcfc9d8c004df1beb80e0c3f8d5c6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/relics.snbt_merged"
+hash = "402c9c7b715d4c203a45124158d6d262af2f2fe97ecc38e0aa4edf3f38286930"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/silent_gear.snbt_merged"
+hash = "02d39bee7a8e3ea617ff20387d788e07b4dca7e9b83ab81f2165e219d7332191"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/storage.snbt_merged"
+hash = "f3f3709580d490e63f48e61e8fffb27156d2bf5ad1cccdeffdfa06c1b5b2373f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/theurgy.snbt_merged"
+hash = "c46d2e9e00b6e4790403d00508261a2038749f916a879e1e1b4cb76e5b7ee5d1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/tips_and_tricks.snbt_merged"
+hash = "2e310047434090e892068ffeb027bc9c27e646485c2e59bb8a1c458476048f07"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/twilight_forest.snbt_merged"
+hash = "a0cd1e4fdece4951c76749dc34d90f9200cbdda56059cee65134be74b888078c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/undergarden.snbt_merged"
+hash = "dbd45d6018c74c5b40d9373609c9752bc97b246049a377779382c3291b2276cc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/welcome.snbt_merged"
+hash = "1d148229cfdb4263bed18c6cf04bc8785fd7ce24354db776fb6b4278b19db571"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/xycraft.snbt_merged"
+hash = "c9a904d07f164d3382427d08be20a77907b24ab7920c46b00622a2a00bdad63b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/file.snbt_merged"
+hash = "45f6e2392554dee375c09f7941b4be99765cf2a931e317f920ab8be2d59fd85e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/reward_table.snbt_merged"
+hash = "b45992ea80d72aa783419a5362f140aa137c0ee0f4f2df36513b0e4140dd9728"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru.snbt"
+hash = "15825b591ffad3623077faffc15dff74576f596ed1351781e72ea37f84ff0e1a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapter.snbt_merged"
+hash = "2407c3ad6e8177063e8858ebb7803c59ab4e275215fbdcbfb71509c563bd5180"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapter_group.snbt_merged"
+hash = "1fbbbe1fa358894d5a077a369607163f65c7527f502db1dbc41445336a949116"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "c75d05ad39df0dac8ca14b9f02ddec49bfc0caa18531b456c8fb5b88737df860"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/allthemodium.snbt_merged"
+hash = "a2816fa3a4bb0a73e2b4cbbdb4b37deaa673a7248287548080dd7586b42c8b79"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/apotheosis_2.snbt_merged"
+hash = "f070f9770e272329a60f03ff954a24c2e35047b300b446e3383afbfde6ff92f0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/apothic_enchanting.snbt_merged"
+hash = "fb6eb17bee67c2f52180a7bcc4ab214b1232f091bc3403fc2cbc94b598fa4b42"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/applied_energistics_2.snbt_merged"
+hash = "65200e86dea203758b4e0361461e27db65e427c86bb712d735c01af179d23bfd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/ars_nouveau.snbt_merged"
+hash = "abc386539f66584c207756570c16a1270c283c2f5de8d4d8ca152cf4dc5b1aee"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/artifacts.snbt_merged"
+hash = "ab8c7c40e6179f68df0abcc53264bf02fb39f189e337f7afaed3977781e82318"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/basic_armor.snbt_merged"
+hash = "2838ab51977d19c36709ca5249a015043064fb49fb19b35dd7c53548ee8915ac"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/basic_logistics.snbt_merged"
+hash = "de9bc97ee4b9a577183d4d1abd5ceac342b03e81954688df996a0db4b9226411"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/basic_power.snbt_merged"
+hash = "ef3c5fe4a21f294dc40d3d436dfebe6ff60cd0d7e4f9ce3da3868171683800a8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/basic_tools.snbt_merged"
+hash = "45ebb2dbab5589fefdd25b7ae9db59936b0e47a86037ec3798fbe8d6adea686b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/bounty_board.snbt_merged"
+hash = "4682988db02772e76bf5deb07be705de4c858ecad7a926dfc29c1fff77906621"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/building_tips.snbt_merged"
+hash = "83d01dc476edc1b44d292ca7ee15fe26f0dbf9d09a4389a0f8683b8f246e4000"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/bumblezone.snbt_merged"
+hash = "6e415cc94b0e4a0810ca3e998ca60d67885fa7d92ef7a1d28e0c11fcc11b9f15"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/cataclysm.snbt_merged"
+hash = "a58f63671a571f9181738c039b7bd45fcd951ecf0b0ceac888ea780a2b33f5a6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/chapter_2_the_star.snbt_merged"
+hash = "df1ea8026927582f6bc436f8446c8c5f992c78d7db01caeacee3192d35945356"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/create.snbt_merged"
+hash = "4c36b9486b418113429691d5637b29c1cccb51cc355d4a35fae1824fdfe5d0de"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/draconic_evolution.snbt_merged"
+hash = "cceb6a0a650de8526ccd0946f00b392286e2106d200332b4a6f6436968b94493"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "dab5bdcae08b3e7588889b05bd42f9a2087183f8dd0aa33a52c92f17214b4895"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/eternal_starlight.snbt_merged"
+hash = "688958789c72cf6892adbcdf3a2f93b5df98ae2bba5dbd52683e1fe9d9c674ae"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/evilcraft.snbt_merged"
+hash = "d6644d6c41b725bd1f61798a2ee08702d9db32d76908995b19fcd99edcae0e9c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/extreme_reactors.snbt_merged"
+hash = "265a939d8941809e7a946725167bafb140e9cc5af4f6ac6b621a437ce0f2cb2e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/food_and_farming.snbt_merged"
+hash = "bbbac42da3fbe21bfba22905faf57e7cbb88d2a9f9ca37b043861403e39f6193"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/forbidden__arcanus.snbt_merged"
+hash = "e94fb6b229cbea7461e49f93fc33f2cd948dae9c8631f69f60bd905500e2e802"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/generators.snbt_merged"
+hash = "6378bb375de243cf2ede1d35ed43f2c3a65d9fbd5cab5ec4ec8c9c02eba7200c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/hostile_neural_networks.snbt_merged"
+hash = "282e18768ba20e447fc769265219883a6bb7e205091f15c5f88862e7c38b6369"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/ice__fire.snbt_merged"
+hash = "b3d8198ff15ff2b39f842ad21490982e3db21745d75f18726abf356d2973d8d0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/immersive_engineering.snbt_merged"
+hash = "c347b0e23861c3b1d0412b9bc1e5ab696ec2400d2635b9b6fff320b5568b7275"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/industrial_foregoing.snbt_merged"
+hash = "95cc29d6737df4ae316dc3932a0ee1d324a843bfc85e6694d97ed3037c309b0f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/integrated_dynamics.snbt_merged"
+hash = "f3f6d68fd9f8b118b14f8bf6348a2dd9fd2ce614036d366cda3e58abc09c9d00"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "01149c9f6783de06d2ee52b75a04d0dc26faaae51e382c7b9ac9bd5c6f6a530f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/justdirethings.snbt_merged"
+hash = "de561a8d2bd6190efa3a7f795f3fbd442a3848a3ebc65be920360002c6b660ce"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/mahou_tsukai.snbt_merged"
+hash = "88af2a1b227ddf2ce7b6ed123324396d9f4474718be2ff6dc1953939feef9e7d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/mainquestline_part_1.snbt_merged"
+hash = "eaf884721fe0962976c1b8f2edbc94110ff7c69046267e7d7c79bc35fb620f45"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/mekanism.snbt_merged"
+hash = "4511879182c15069ed9361bf89180740f10b378d26e33666c65ff23b102248d2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/mekanism_reactors.snbt_merged"
+hash = "de2b255225fbf2f29123dc1ff90d42b58333b086eb33c79a189135246cecb6f1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/mi_digital.snbt_merged"
+hash = "2e060c5118b86092b4217cb9ab9ecc7d6c610389841b68daba0ea11ec20e25eb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/mi_electric.snbt_merged"
+hash = "4792d412a500c9da70ec274c31d896dd61cc4d0847d0cad513a7a678018cc923"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/mi_endgame.snbt_merged"
+hash = "a7fd0edcaaf4bb6cee51adb81fc03ae372eb44297d4d23eb2bf46617f64c3435"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/mi_steam.snbt_merged"
+hash = "767cede86665f9a8912a20533ea1b73af0b33ba08a5c3f7f825f6a529fd48b33"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/modular_router.snbt_merged"
+hash = "905a32c616de042b725180bdce8a0c1455c9ebad155a51bdc74e237b82cdd40a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/natures_aura.snbt_merged"
+hash = "bfaa0953bb868e9976180e2e1399f50e118132c5d1668214697756d6d088bef6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/occultism.snbt_merged"
+hash = "caf17e5b4facc341af7bbe0d88db65a7d402535fd678650499713da75c5016c1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/oritech.snbt_merged"
+hash = "e770e4dcc6f854f70fd520a5731090b3f3fdc1dcf1695558f336798122fd15ce"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/pneumaticcraft.snbt_merged"
+hash = "dc9c391a8106fe46287915783d2a42a764eab7ddb8957fdf785214199fd18fe2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/powah.snbt_merged"
+hash = "77c298d14ca1440681b5946a9046673483109d9f75751f4c6be914c4dc610c51"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/productive_bees.snbt_merged"
+hash = "92f15ff1da14f85c6060572676a851cb20d905a40d35903984e12be29ad12308"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/productive_trees.snbt_merged"
+hash = "6af028323d1c8100c8cc17c497d290012681ab64de40562313b9451db5ae75b4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/pylons.snbt_merged"
+hash = "c8109515815cb89e9bc78ea55c7309818d193e91951067a81a2afba27223d6dc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/railcraft.snbt_merged"
+hash = "97b5d50c6d31ff44120d7e5361bdcd391a33f1ee8d97700a52e0643c4c026ad6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/refined_storage.snbt_merged"
+hash = "66874bfe9e9bead307bc8b8c1c3552c9c1da9a7b7ce6b430d75ea2c079bbca98"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/relics.snbt_merged"
+hash = "ff35b898824d6448ef209540b8715d464c3cd8ea060726a76e3c64649878dedd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/rust_free_and_oiled.snbt_merged"
+hash = "0d9e65035396f5217cc6ccf5084325a16a9210bc069dc1e102eb580adb5d2af4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/silent_gear.snbt_merged"
+hash = "1672d2cac03080557d7f76467b877d31d533acc20c87b3dcf46fa3f5d44a97bf"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/steam_age.snbt_merged"
+hash = "64fa990f643c8447bd7f8445c2018843be4d220dbcb769e6e0869772477ebc67"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/storage.snbt_merged"
+hash = "8358d8735c2a14322825babeeaddce2a29e34832b20293a4004635029264f187"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/the_electric_age.snbt_merged"
+hash = "66fdaa07229803625d25762c2487551957a1980ff2484a33e49294d1fc5a45f1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/theurgy.snbt_merged"
+hash = "978dda3c6722abca2eae3181c93e179917b10283deac49ed941091bf08280db4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/tips_and_tricks.snbt_merged"
+hash = "007572af64bb7acdf78fe7e340b493b0d4861afdb6af5d9ae4a4ae34ded357c7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/twilight_forest.snbt_merged"
+hash = "48ed49664b3043e6f0fe963620fb07507fc8a95bd013acbd9052f288d8b8bc1f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/undergarden.snbt_merged"
+hash = "a8752a52e3243a4b29c22c3e2e9c8ca95b6cafe5df2b7701af0d2a700289e059"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/welcome.snbt_merged"
+hash = "c3db37615c32beb010b5f6eefae9f501b43ce01d3cdd583ebec738185443731e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/chapters/xycraft.snbt_merged"
+hash = "92c09514e3ec69b232c8dd6f342ef080304977d9805ab53e402cb37e1c92f8f8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/file.snbt_merged"
+hash = "45f6e2392554dee375c09f7941b4be99765cf2a931e317f920ab8be2d59fd85e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru/reward_table.snbt_merged"
+hash = "44837b9a0ca30b70ed28614bb7734cdc8efe695fd3234867306a3b351621a3aa"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr.snbt"
+hash = "a214556d31d6c8ec702a4dbd54b9e73bcf38c3090f6bec1617dbac5960a6d8d5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapter.snbt_merged"
+hash = "72db5a181e07579539c8d77b93e54bfd65e55ec7a3d67b13b87e07080219bb72"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapter_group.snbt_merged"
+hash = "45e8748b553f478f0980e5da0503a08cf175f75915173a5fe0f392cafed72585"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "b1b9e54a978db99c00a18065c3f51378bfeab6543338f585ee26ff366a71bc38"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/aether.snbt_merged"
+hash = "cbb322f6e8b09fbf568c9996ebdee840a79a464c27d0f42bb43bddfbf5173a17"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/allthemodium.snbt_merged"
+hash = "7bc982a7a008df1a637515f77029f0540827601ad8ab1f596b098ec04e981e37"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/apotheosis_2.snbt_merged"
+hash = "8bb4c660b296ed9e07834441fc779aeeeeb87a5a09232697a32857b29fe4b4ff"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/apotheosis_gear.snbt_merged"
+hash = "3c2c6779ff30af5cacc24ac7a823e8f1defceeed3100dd2bd8e9e2ce57be892a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/apothic_enchanting.snbt_merged"
+hash = "294371be78ca3e4afc22a9308f79c1e7faa4c67bc34f8637eb1bb02018888e7f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/applied_energistics_2.snbt_merged"
+hash = "177bc1b403f30eae11e0ad18e706bf6038770feec9ae2ea233efab7ce4517665"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/ars_nouveau.snbt_merged"
+hash = "297fcc87e0310162fd4a4db18f9997c8c5affc115e81a687d84aba1bc4ec19c7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/artifacts.snbt_merged"
+hash = "a93843ff3dd4e67a26a8b501b484cf6c7ce138f363b6a949d0e1fae614b4213e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/auroral.snbt_merged"
+hash = "d7e03cfa6e87f2d880441facb3974a83a4416495f9294cbf566c948fc630ce3f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/basic_armor.snbt_merged"
+hash = "978339799224ae17a246c6a8122615063bec3eb0278c6cbfd44826e0c8406bca"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/basic_logistics.snbt_merged"
+hash = "0e74b75112cadb9ac428a37228ef2b3da929e1f1a593e1c427c3f03aea94ce80"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/basic_power.snbt_merged"
+hash = "fd1708a71baa729941917f60e5157fdb5c313b29dfc578168a24a4fbdd17c915"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/basic_tools.snbt_merged"
+hash = "0dba824b23d814f683c1dba3a461868ccb27f25122037b4d39fa66787a75751e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/bounty_board.snbt_merged"
+hash = "87f8e0472840b11bd04f43f96a157a0d1f2ce89fee0792fffd95b20bd65637f9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/building_tips.snbt_merged"
+hash = "11c0e7b685622b8532154ff8fc10c7d1eb2b7ac0fda0d1931baad5177ccd7990"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/bumblezone.snbt_merged"
+hash = "817c5ef9581fd947b8952890ff9c917d9d159af954d80f20b41b80d8996aada8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/cataclysm.snbt_merged"
+hash = "135943acd1837c29cd7f320153a58f653d92252c1f9805dfb5af74e1dbbc72dc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/chapter_2_the_star.snbt_merged"
+hash = "9c7d3df1598bda5d4e65957b264e59721496c0411e99d20e6d00330c605da077"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/create.snbt_merged"
+hash = "b743554d0a6af8f0e9924618064cf8e764cdcea79d279d429ef892ce6b5eb3e2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/create_addons.snbt_merged"
+hash = "d9572ffeac89510b6dc44fe4cb54ed948978828c5565f33311caa73ff7503ce5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/deeper_and_darker.snbt_merged"
+hash = "773b95e42d8cdff534c2e580c2dd0c7cad08a4af35ce01488a3e2d639591e218"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/draconic_evolution.snbt_merged"
+hash = "de65fa5711629d8b8619786d2f3b9d965b31e76f495b9f01c95656da2db5e00f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "c58bea55c16c01c64562970cc8f38702ce22ee28361c790dffea690a6a7eebe4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/eternal_starlight.snbt_merged"
+hash = "21e2d69ec4310d4b0d5f5b0f31581620895a190e991398f3df4fa9331e28590d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/evilcraft.snbt_merged"
+hash = "ada215303a8fcc871c0653fcbca450cdd8eddc36ab96afe61c9cb89132e28a93"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/extended__advanced_ae.snbt_merged"
+hash = "a83d96d2b0ea96ceef20813e0a914849ea39f65def2f1e7c03dc934159259140"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/extreme_reactors.snbt_merged"
+hash = "a29f741741fb1517b63ec62d850c1342bde8a514bdbb8b36f6fb91eecf544910"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/food_and_farming.snbt_merged"
+hash = "3f391f55e1a2fe0472292b21c50af41691af5664de3b7bb3a2f7945ff113d8db"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/forbidden__arcanus.snbt_merged"
+hash = "e7e9082cf813ccd937eaca15f7cc5819f9cf17d1958f0bd8538a2b1b2f6c63f5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/generators.snbt_merged"
+hash = "37c9184a14a1e2c46c4d0a3ff595d9d3712cb4252029dcd60ecf0681f874c509"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/hostile_neural_networks.snbt_merged"
+hash = "822d6af9dd9c98785de40bb5348591bfd02fa6f7b2b8cb57935f4993a31054a8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/ice__fire.snbt_merged"
+hash = "bd11c4e2385bd125d685aba64cd77795ccc3c9e384932277d86e67737133cd78"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/immersive_engineering.snbt_merged"
+hash = "7b5aae4d36732d43fa1e66548584493163cc326377e0f8e4dd7810d36e30718c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/industrial_foregoing.snbt_merged"
+hash = "f1172f48eb65410d01104d5cd760551be4941b6ddb650b22c9f0485f7edd26ab"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/integrated_dynamics.snbt_merged"
+hash = "da850ba64504d3e9c7ff2accc6187bcc3cbb559044b5a557b18d180c750c9d3f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "591f3ad98d48071089be8c8687edafbf2eb9db7c9a1891e21c1cd5c1510b9aad"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/justdirethings.snbt_merged"
+hash = "6326f2b6490223cf34e554c60220ba550a354dc819c55610badcc352d90b34b8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/mahou_tsukai.snbt_merged"
+hash = "f1634cc65c326ef21a9d62abab366ca9f4a8302be99909a27c4cd225fe04ab70"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/mainquestline_part_1.snbt_merged"
+hash = "6a1bba9b2a15f9f465b3f8c111ce3862b39203991e124ec6ef55f68e2cfbf476"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/mekanism.snbt_merged"
+hash = "873d661e76c1e09690c752a99d185c8ec7a2396a0e84580eed7f865ab62d634d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/mekanism_reactors.snbt_merged"
+hash = "700fbd12ff5b768f8521af967e4a15c9f18b240bb57287a17f3ea1d9f39aa88b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/mi_digital.snbt_merged"
+hash = "20f4cfba9897dbc55a172b287408818a724b9aefb9c290af2bbc55d93309e09e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/mi_electric.snbt_merged"
+hash = "31333af816465bc1b86b0c752c9fdf1076dde70a5cc3be83a6e85a4c2a1789a7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/mi_endgame.snbt_merged"
+hash = "905487180a2b972b935caa63333579be401e42cb61b72987644bcb338712e12e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/mi_steam.snbt_merged"
+hash = "42aaf640e8b0b33e68f24ab2c313e6bca86b10172a0083c82db7913cf88d7a09"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/modular_router.snbt_merged"
+hash = "2e3bcac88bb1dad7ce626f7c1d87f86f8e191586e4d147850a7f204707bafe02"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/natures_aura.snbt_merged"
+hash = "693d42b83a3c89006c2205e7652ef83e07acb7ca1f29814410361cd2836efa0f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/neo_vitae.snbt_merged"
+hash = "cb99ae5cdc00afac09411dd14733d597d43603732439f007cd4e0951f128c8fe"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/occultism.snbt_merged"
+hash = "deaf68befcb5ac7269a7bfac281ff84c597852c7d224c1af411c309468baa2c6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/oritech.snbt_merged"
+hash = "b4a9a25dd92c4fd4858fc6be18add165358dfa44de227c7a5e1223d5af45d3dc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/pneumaticcraft.snbt_merged"
+hash = "d2cb43ea52b5078f543cad1b1b4f85c8a7a7f7ce7937ecdab245f9c7d76dd60b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/powah.snbt_merged"
+hash = "3ec00f2f5a27693f107bc3d7e52eb605bee9ca15fff6f6edf3098034db7ed472"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/productive_bees.snbt_merged"
+hash = "665bc46412cd68adbc0bce33cbede6f4a37474a20a0f5d7259c8bf29676f445c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/productive_trees.snbt_merged"
+hash = "9b5c2f8862e0a56d9fa3aae61e88e066a382e35b98f799430b04dae3288d8dac"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/pylons.snbt_merged"
+hash = "5d6b6a0f984f330c834eee333b45e13a67da8fc7ea8256eae98ff628228231a3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/railcraft.snbt_merged"
+hash = "c171cd129e47cd5d3b27d4e7c6fd2b945515cd2c2ceb33f05f0fadafb8dfea27"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/refined_storage.snbt_merged"
+hash = "cc27b7692c76997f5578f9ec0fc260e692a941594b7917060746f0b1a94c02cd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/relics.snbt_merged"
+hash = "40adea33e959e83c70a04a4432001739591a77952138ad4c569498128e1a9b1b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/silent_gear.snbt_merged"
+hash = "47e14aaf84d4d79401c41cf0182398d29801bfd8200dbb2d06e813dfbce4b3c3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/storage.snbt_merged"
+hash = "c31532d9c6dbafc270056c7d912c93ece0f54ebee05232849b0e4b82ba3d5819"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/theurgy.snbt_merged"
+hash = "7c42e5fb7db4c9662db387c0b941ffd0e707e23b70cd2ab5da108347796445c3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/tips_and_tricks.snbt_merged"
+hash = "c4b866622f05c7dbc499ae8a25592aa5f0288f2241d65798dd1dbc24965669af"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/twilight_forest.snbt_merged"
+hash = "eacf8d4aaf6e20a6e654e525bcd89e6b33ccbe4ccb6a3129f37eaabc6b74ff08"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/undergarden.snbt_merged"
+hash = "f48775df89abb4dac1c3cc05963c8f3ddbd7d450b75efe3055436b014891291b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/welcome.snbt_merged"
+hash = "52e93cbe08bb3ac7471c5622143d76ac07d3bdee00f97bb164116a3f810e0bba"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/chapters/xycraft.snbt_merged"
+hash = "0e0a94025a84ef276403f2faad43d0a1f42c977c64135638f6176094ccb99280"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/file.snbt_merged"
+hash = "0bee33c3134647e9d6e1b4e01f643f9a6c3c606e7cd1e54b377d4ef2ffe87011"
+
+[[files]]
+file = "config/ftbquests/quests/lang/tr_tr/reward_table.snbt_merged"
+hash = "ec5a90432bd83213aae65c3629719ffa402f7f951b85b60da6575537a946ee1d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua.snbt"
+hash = "271fa034ea21450d7c13c80d185b7703ef4a8b02a2017e417fc27e5015bfbb7c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapter.snbt_merged"
+hash = "32db32ce7e7de10c94a66a2394e7f2b2dd5359dbc63ddfcfa64074ee2466d7c5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapter_group.snbt_merged"
+hash = "c1209183a446f740531651c50d74a43542be9171cfec3d648e468e5a4fa01247"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "1826ffe675fce645e206250629b39937bfcde9a5c630520c40467bf4d9c94a20"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/allthemodium.snbt_merged"
+hash = "1de7c929aa64fdf80028561a7f8e9120be0bf52526d6212657203e8d7b26042f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/apotheosis_2.snbt_merged"
+hash = "12da8a7d3ba958ff32f4b863ccd9adf29930538e6a52f67118ef6a2a427d8bc8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/apothic_enchanting.snbt_merged"
+hash = "8990624ddd4094d048394f78ca1ec24c7c43bb55345ba5a2d5d4fed3c7af5f1e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/applied_energistics_2.snbt_merged"
+hash = "8568277fe337a0be661c4331bf37110389429a00c5d96e74377e65294fdea9a8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/ars_nouveau.snbt_merged"
+hash = "0c40d53f36c6d5ebd44a21c88c6e3d3f155a48d832b3b194682d28975b089f5a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/artifacts.snbt_merged"
+hash = "e7bab862ec1c630787f24e3bf2d57bb02690795de021ea1acef4b07164490fc1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/basic_armor.snbt_merged"
+hash = "9fcb7081b4ac6a8c77955215ffff62784f39d0d206e8d793d7b35ca53dd53e8a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/basic_logistics.snbt_merged"
+hash = "20dce5d3912260a85b7931130fa63e5b385b0c8af57c18b92824e0cbaa11782b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/basic_power.snbt_merged"
+hash = "081cd7a72429d46a119491f54dd2d2bb39b6c0d87625a30f1dfd0090e10a6cf9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/basic_tools.snbt_merged"
+hash = "4fc587163bb2f9b23b29a3fff412a221433bc11dee063c7614366132afa25420"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/bounty_board.snbt_merged"
+hash = "d27afe1bfdd7bb45666c85809e0a6fbec60961bca0c847b63b7e35dbb8270291"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/building_tips.snbt_merged"
+hash = "f82f447bb5a4f0ce5459e16cda292345d5afc42ccb17e003eee1ddf508281145"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/bumblezone.snbt_merged"
+hash = "1750556890e23cbcd9c3ea463e7297d47cac7f77fcd70fc54a9f2d646b542054"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/cataclysm.snbt_merged"
+hash = "af933260e6e9b94111208fa24e0545d7c4a4307fb93987901d94fee0538b63c7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/chapter_2_the_star.snbt_merged"
+hash = "8168e51557b3830a90b2fd1c4b0a1e08d7b12a7adbdf2c5b40ded434b8320196"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/create.snbt_merged"
+hash = "58ec3e8cc7b311a9e17506d1c1eb71e40938de4224a2c1986c0313c6d51255f6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "b6f399089cf2e8bf4137747400f3a9fa48592253b06c1de4bcbdd12d550e5dc7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/eternal_starlight.snbt_merged"
+hash = "f5e3c5fd3f1b57276bfc8c21734e64c2c5fdcf1088bc212642d0e52d86736754"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/evilcraft.snbt_merged"
+hash = "6eaa582f31d4d4cb25b6bec63dcf7023e626b7f84b501f3d339475abaeb0ddd1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/extreme_reactors.snbt_merged"
+hash = "844354fd50288c25680d40ffabe39279242c511440692221c0e5d1cdb7e1c177"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/food_and_farming.snbt_merged"
+hash = "ddb89639b413335541a0b13509b8c4ad9bc36e0976af146d26eb38f7d9bffe97"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/forbidden__arcanus.snbt_merged"
+hash = "0d86b90664315d1d640598f0f8c06916bc88ea54869b4ac60bccad98698edd0b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/generators.snbt_merged"
+hash = "a88869a95f32b05515c26dcb8233b52484732c06aa00140909483ce955cea4f0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/hostile_neural_networks.snbt_merged"
+hash = "86ce22b9d993833dd71780805398854cefb8934bba2c3e2352012f7e6737216e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/immersive_engineering.snbt_merged"
+hash = "413633f5a760512c2b975e3ca2ef7f07c96a5a7f3f6751dc6c44c72b617f7caf"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/industrial_foregoing.snbt_merged"
+hash = "1bf4c6608c9d8a3619bfb5ae25c4ede3c254919b9f4e096df136f225ca2713de"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/integrated_dynamics.snbt_merged"
+hash = "dd8d7ffe153e3ff9a741f68b19131651d85edd43fc4aa754c2461efc3c595470"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "1bf23028d899295388e1f75abe4ea3b09cb4221e6160d1118372fab523cf2af3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/justdirethings.snbt_merged"
+hash = "08c91b0228e87bfeee6ba571afe23e28386d924e0588da04a8706f0510085a7b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/mahou_tsukai.snbt_merged"
+hash = "0df82b9acdb1e34a2e72c3ee177128bf04d40ba23924085b28dc35aee531f1ae"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/mainquestline_part_1.snbt_merged"
+hash = "f078230d42290e9b2e8d139622d80d006d2b1900e07b5e311a3339f1b4908ad7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/mekanism.snbt_merged"
+hash = "d172653da8f90d1699f8649dad6790d10b51284124eda2cf2d0a20e67d656177"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/mekanism_reactors.snbt_merged"
+hash = "66f992f5d852d4387d4ffcca40e501e92fc95803db9505d78c371180120fa1a0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/modular_router.snbt_merged"
+hash = "0f6692637bc4d88325a82809e30deb892c03f008f010a9027602a9f60f179fc7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/natures_aura.snbt_merged"
+hash = "132848ebbd21a56316974888cf1545ffeeceebe20d898e603246ed7b9c48dfa9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/occultism.snbt_merged"
+hash = "1cade3c4638980e78ee016821640207bb32e9305496350734eade264bc36ab08"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/oritech.snbt_merged"
+hash = "051b1787ab73e6a38bcdbd922e0e69bd5be53633243233c118daff8daaf0934e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/pneumaticcraft.snbt_merged"
+hash = "f44bbb76d5334f35eea6d9391d573d4008a6572c8065f1661da16c698f9eeac5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/powah.snbt_merged"
+hash = "03bd8b1e81ebbde13a731b58a61658741eb961e1832f01f13adfb29da5a6b102"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/productive_bees.snbt_merged"
+hash = "39670331cb540ec005e7ecf228f654db1cb58fe485407578206263c3e693dd0e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/productive_trees.snbt_merged"
+hash = "6e03fae1e864daf10e04e9f9504eecfac25628545192af30d518694555537476"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/pylons.snbt_merged"
+hash = "980f6cdd858d7f58385ab7cba820d812b498fbbda10a0d2e266cd680b57e4aee"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/railcraft.snbt_merged"
+hash = "08e20084cea344344837ef60968797734084c86960e4b9ddc6438b595c48c0d5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/relics.snbt_merged"
+hash = "8418339a0453a38d5424249b1ff80e76d7f2db5b8ccd18b085028ce2826b9dd7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/rust_free_and_oiled.snbt_merged"
+hash = "867c3de7bfa00781387d8185682cf72c65d43f9936f001a078f1fc5e035a8bf8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/silent_gear.snbt_merged"
+hash = "6de2bb5bbd4506a65190666ba46ab52a52a4302d7feff5529f66859a93dbb0de"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/steam_age.snbt_merged"
+hash = "9eeeb38038369209794db2ea6fa3107861891049bd6c27ae2707d35525bc8485"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/storage.snbt_merged"
+hash = "dbc55119e7ab8e8becb87b93b9292b3e4e6a1c695aa9edd86c89c9aca653ee63"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/the_electric_age.snbt_merged"
+hash = "b1d1567a5ed44261fb85f7cb98871e0dd6920512eb806cf736f7c492bf63f442"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/theurgy.snbt_merged"
+hash = "8d77bdde300e41ebcce254efdaa67e9416ae1d2075f29e04088eded8efeb0328"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/tips_and_tricks.snbt_merged"
+hash = "f6875b4a9d2ea00dbc402a8b99575b3dff986505614a833f786b5a48bab22264"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/twilight_forest.snbt_merged"
+hash = "e6d0fb8a5fbc6dd60bb70910d26509ff368b0b03bd8480cbe7446bc17fddb8bd"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/undergarden.snbt_merged"
+hash = "a1e967f73e3f7eea9b8b2a13ca99094d9983d8991e4e1047a3104732657a7250"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/welcome.snbt_merged"
+hash = "f5c80b2530ddd2fb86cb2047d7874a1d175d2264fb954baa986383a66c03aa44"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/chapters/xycraft.snbt_merged"
+hash = "82bad91225e8a0ee3dbd96c1f6f0051b82b0d1a995e67d660fddf7f2ab18f5a1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/file.snbt_merged"
+hash = "45f6e2392554dee375c09f7941b4be99765cf2a931e317f920ab8be2d59fd85e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua/reward_table.snbt_merged"
+hash = "f440a6c61439d628b065fafff2776e2cfd08d75a1d277e781ffd25472427631f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn.snbt"
+hash = "65e220ab88dcc7f58a59d6d77b9b7490c5665659605aac25b30205adf3399a2c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapter.snbt_merged"
+hash = "eddb077c65ce0ee05d467eac89a4a09605e7c8ff5570084b878d10c362975570"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapter_group.snbt_merged"
+hash = "4170b7989c8eebf6e1219780f1cae2877f9af6e10e7f047498d6230d4bff4c7d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/achapter_2r_6the_atm_star.snbt_merged"
+hash = "c7b98d2bd0cffafb1b46837c82f4ec41ab27bfd419f4b3001ea7566b8191e64b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/allthemodium.snbt_merged"
+hash = "0b62da967d90ee2fa629c8bb87ecd6380d2af3a6ae80de9e8ab4d0f0a8e892e1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/apotheosis_2.snbt_merged"
+hash = "cd476f46bd1dffec0ed15db2eda023b12d0f96f7e86a8baa0577d34474c3d2e1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/apotheosis_gear.snbt_merged"
+hash = "70a73a1fa89e79bae34e6613eafcbd181ab3314201ff99aa9c008b1cf3119e5b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/apothic_enchanting.snbt_merged"
+hash = "0db047ddcbc6ae0135963dc11ca267d506634f4418f1a9dd703a33d1934aa5b6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/applied_energistics_2.snbt_merged"
+hash = "6002c6921500fec449043852f6721398be4849fbf69b6ff712c9d03fbe5f2aa4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/ars_nouveau.snbt_merged"
+hash = "4f18b6ae023dc8c2514eeda8c71df3bd4bedc0df003a929c6d72f44aa0ae7739"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/artifacts.snbt_merged"
+hash = "5da5d972e6f6c09acc785feb45e084d7cc0c87bdb303e334d5d9d0fccec90f23"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/basic_armor.snbt_merged"
+hash = "923dd0bc28d31ac2baaa65f30c4b420fb4ab4ecc1fa854ef450caf5f856ef2d8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/basic_logistics.snbt_merged"
+hash = "9aab0ab6b9fd50b457b30c75e290757a9d9911338712f51c2f802fd56e7d1cd3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/basic_power.snbt_merged"
+hash = "651ce22a28bc364ef6c41c2f897d02e6efa8e2f16152e295df481ba05ef80a87"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/basic_tools.snbt_merged"
+hash = "5ccfb6d85082887bb0edf886ec028106721e4859c8d9b6f76623e3920811066c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/bounty_board.snbt_merged"
+hash = "f0b01074d30cdf5469d1060f1c0da22f4a118dffeaa2abb7cd6dad1f86263b29"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/building_tips.snbt_merged"
+hash = "274d02f872dd607673805941becc256724cbcb5f9577098e4f0bab9f147c1c70"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/bumblezone.snbt_merged"
+hash = "042cf00cabb7d7b51a27b9d05ca37613e8343c13a7501a20cc8aad212c2d505b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/cataclysm.snbt_merged"
+hash = "0d8357c9b1f6b4ce8df45451d765ec729f0f401db2e6f4b9a71030dae515efcb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/chapter_2_the_star.snbt_merged"
+hash = "ea4fd00086f135cda2435acba20ed6752dcf301745ff51fbcb6bd9b320461770"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/create.snbt_merged"
+hash = "04398f28c4db66d2acb34f5e2484ccb59051a39655503ab389c20d8e3ccac8e7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/deeper_and_darker.snbt_merged"
+hash = "63f7e0db35caaa90d47e2744113f259236a26eee6298bbaccc5ba4e9cb26e53f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/draconic_evolution.snbt_merged"
+hash = "b7fbadc49607de5c434d0182f19e83bf4b7622eebb27de7b49959afc0d060404"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/elmystical_agriculturerr.snbt_merged"
+hash = "26cb5e02ef89cbcb71bcac7d854e2a24ea64ce4b7fb00c30f658f0ab63bb9a71"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/eternal_starlight.snbt_merged"
+hash = "f7bbb785a66c7c34b51fbfd0cdc9e6c356c411cbb0ffe55706bfd2d49b5d5b78"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/evilcraft.snbt_merged"
+hash = "27ff9c71c11b1137413651191f8ef76bb45e4ea4a5f23eea05da657601b011de"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/extended__advanced_ae.snbt_merged"
+hash = "b260401afcec4f9f1f4325d77acbbce3bf86a1da84164c3c593a24352373ef78"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/extreme_reactors.snbt_merged"
+hash = "2c62d35d53c5fed593c10b251443883c087741ccb80abead69fc103b89421f0f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/food_and_farming.snbt_merged"
+hash = "05d9e52e4eee3afd53e2789790d69d98d393d0b13104c0db36d5f1b2a7885703"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/forbidden__arcanus.snbt_merged"
+hash = "b809af109b2e286aff2e92b61cc9a67b0e4fed8bf14f5f436e01bfe235bcd824"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/generators.snbt_merged"
+hash = "f8c17e75b99b39c82486df73b9549f202f6ad4f4afdba6515d122d440e8de640"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/hostile_neural_networks.snbt_merged"
+hash = "cb83117745d3f66bc3a3dee38710271b818a9d81c0b7933135f9dacdea7b4690"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/ice__fire.snbt_merged"
+hash = "1d03ef00f0f8208350871bae6bd5d6c2235b15c07ab66fae8d88b6b9ea3a68bf"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/immersive_engineering.snbt_merged"
+hash = "6ad72ee26aca2d4b843e867b2a869b5a60eb89faa62e9fdc4a41cb8e159093a0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/industrial_foregoing.snbt_merged"
+hash = "0d40cf9cfb09306ade51eb9702536fa793d1f19bd9bc460a221abe4efeedb569"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/integrated_dynamics.snbt_merged"
+hash = "9347b4ddc9b4e595aedcd8438726bba4e7a92f323b273d2eced5587afe5e54f4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/iron_spells_and_spellbooks.snbt_merged"
+hash = "b15a8b4ec4cc4881740c91b6d7fdf5e3130783882b9a445590901d11925a04a5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/justdirethings.snbt_merged"
+hash = "51cce21648a1a2f7b3bcaa0745c14cb5f424b86307274eea2b64f28a0c4351fc"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/mahou_tsukai.snbt_merged"
+hash = "fa9ccd2db77c837657083efbdcf6edf9079dbb9f06628721d0a94900e0537eec"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/mainquestline_part_1.snbt_merged"
+hash = "e39d9dc18da7144891defeb5488e72cdbe5dfb628fb5d4d4b678b82a43c15426"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/mekanism.snbt_merged"
+hash = "7831dceb6dce69d7f13b53fe403e752a7cad0fb219577652d81b608bb6f839b5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/mekanism_reactors.snbt_merged"
+hash = "56acc1ab9b42b111f37d504c04f41f27d90055497281f90bfc53323a44803943"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/mi_digital.snbt_merged"
+hash = "da4974ec9872eeccf44b80ac3081eb7a6307dbefdaa001bf778cddb54c90fc4b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/mi_electric.snbt_merged"
+hash = "1807c8aac7c5aed8371d8cebcb390b92201feae44a3675c3e96fb04e95e57c60"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/mi_endgame.snbt_merged"
+hash = "c260cfc005094ba333a96f9573ab59960238f130b894f2ec384ac83a6445e6fb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/mi_steam.snbt_merged"
+hash = "bbffbde8c26a29d36c6bd3a09f5129e3d239eab935f7c37b68847adc8bd0b76e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/modular_router.snbt_merged"
+hash = "aacef61a6b7d4b0be51492dff94b2a08a91bd1952a06a0ffbcd0188872359985"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/natures_aura.snbt_merged"
+hash = "4e78876b33abb4e6205de38aec22d9f293f85868ed2f18ae5fdc3adae4dab7a8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/occultism.snbt_merged"
+hash = "8fd99cfde06a712f94cb7f96edee371cf8ab66e7ab87513764510842b97d6fe7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/oritech.snbt_merged"
+hash = "95a8cefa1a8780151f286b34c6f4c6ff16c3ddc4dab7deb1c73b491cf66ebac6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/pneumaticcraft.snbt_merged"
+hash = "618b68fc2749d01bc17dbed553cc061a09781fbd316775725efbd78685c9a6c7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/powah.snbt_merged"
+hash = "e72c94041f6b84f1519f35e20cfb261c243a693325d591935e6d46c350a12e90"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/productive_bees.snbt_merged"
+hash = "8994e78e53f1935297e81a712521f71c87c719f3c7d42e899013ad59db973c62"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/productive_trees.snbt_merged"
+hash = "9d21aa191292c1a73c6d462b8b8a6a4ebdc16e5543594ccbe4fdf5ca78a39b4f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/pylons.snbt_merged"
+hash = "4e750745ce8934654a23aa82166e2f5c72bd7e2b83c31e3596b4a8f0ace76447"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/railcraft.snbt_merged"
+hash = "3e44a6553b7171061d78bafd60843b0b8957bc94706f5e467493c989770b4581"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/refined_storage.snbt_merged"
+hash = "b78bbed23a523b22547cce459aa9a2e55312d529b8e06236586dc646d9fc4136"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/relics.snbt_merged"
+hash = "8aafcf03de87dd3ff7c742439b0319cb0e29f02c05f5a69888d3a174fc8ce356"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/silent_gear.snbt_merged"
+hash = "496334e306956e6ba5a6291acce3ab07e07ec15a3383289880e1223c5e31379a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/storage.snbt_merged"
+hash = "737feedaaddad0adeec8e152c57d5aa26334963e03845c9ceb33d34a727e376b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/theurgy.snbt_merged"
+hash = "ef5ab37aaf93ebc2821df42129a8ba5afb8417c8157b617137afd3c2bcb0a6ae"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/tips_and_tricks.snbt_merged"
+hash = "ff9d8640b1ce85fc0dec24c959125698e3777f48e1ca52b333f9632217ba4bb0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/twilight_forest.snbt_merged"
+hash = "832b2c54390e3098e66ed94bef4efbd88892f0f51a4b84288be60e7f89d57809"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/undergarden.snbt_merged"
+hash = "9cc6e90e143add51919be8e9fdc78bd62c84446376534fe3fb9911bae0371e8b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/welcome.snbt_merged"
+hash = "7a14abe7f9134cc3b4800723f1553da1d90caf5ad695569d22a1bb02ecfd288f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/chapters/xycraft.snbt_merged"
+hash = "434e43b45be8ab85d4d39310e93c31346d7fa3fb661ff1dd2da6b920020ff94e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/file.snbt_merged"
+hash = "b657ff7d13ecc9c1ffc83500ea9f0f4b2027a1b079146a10991faa5460c1fd06"
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn/reward_table.snbt_merged"
+hash = "0cd70a3bbe805801ce4b54d96c431e8c86a863de92e142facf1bf84f37dc78ba"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/00e1fafd0ef07752.snbt"
+hash = "c38cc0987be071d33c64de9599382ab02e426e9a0e4b58b541e00c11dd802a0a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/08f142cc52b97ff5.snbt"
+hash = "c569ac99b96ec66ef238af70a5ee166d3fdef000a3d9a54fa7b1f009040ca265"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/0c83c7a93ed80a36.snbt"
+hash = "397e179fab5c84f6079b4cee0a3a788fcbbbf59b5425d279703827c43b5ea9a9"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/11204745e52b4c0c.snbt"
+hash = "6edbc496c90f7b939bf4d7c7cc6e48a3c8735d7f9e1e465be22d08f2b56a8855"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/1ae4a39086ca5564.snbt"
+hash = "3a762f4f622f9f4e523eb510c6625710706dc68bafbc0c18993638a17ae370cf"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/1db1eeda7b79672b.snbt"
+hash = "2e3b6a4fa228c205841f0a6f86e036004906e87c7af212611dcc1bc7e8053846"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/1ec6956fa2bb2b00.snbt"
+hash = "fc4b9e88684dd68d6c6b080be2e1fb89ae4fb4ed72b5b225ca14c34e00fa188b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/2b3ce3172f836885.snbt"
+hash = "cac4add24d54b462bdd05d552758e1f07f2537bfc854ee6aa068bf466eb4e9f8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/3602f483568b92ba.snbt"
+hash = "ca70480be590bdbe97b30a69002a841658de7d8142f7b7daf354733795e974d0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/37f912bdb7c8e6b6.snbt"
+hash = "9ce037163c8ed3b7cf0f3210d2ce0eee69f4b1348616d641da9fb3eeb0fc1bd3"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/38ea3d35ff94dd47.snbt"
+hash = "080c8910005e63bf967d1016e09eafa86a4824aab7f87b751323a9748ac0ae75"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/3efa2a65d70fadcc.snbt"
+hash = "3528d3d0ba25dd4ab463bf3e3f969b5f1fbe64449b6ff58a5e8b73180a8271b3"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5832c9bcfdb476af.snbt"
+hash = "bd2f9cad5e2465dd8a6f7ec1fc0d4a4a173e13b61f59c60d63208708104be09e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5958f7d688a0101d.snbt"
+hash = "8641182901f7d81544b89f42e88f88f6c935b7b7bcc7c08cb5000ef548cbf6f8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5f919ccd30d9e7f6.snbt"
+hash = "f7b780eb84a81ee0ea33f51f57043dae121a7824a0c76c77d1c70cf8aa4cace9"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/611a165b35847a5a.snbt"
+hash = "c4f03044235d389d4cfc6bab9d914191ada8b9f5c5af0f438a46b550163163ca"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/636c0f2a58ad8fc1.snbt"
+hash = "fec9cdc014c1905ad711e4b665ddbfb30300a4f330aa6460deafa007c2f3ac50"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/64e6d6a658988648.snbt"
+hash = "bd098b40fa6dd5d75089e00103ff43c5b8845cd83499beb17e440912193284b6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/677c7d01e9c0064b.snbt"
+hash = "6c5f686cc2a9605f0cbf9e0c3f7733576fdfd411cd5c4909b4f95343978d8915"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/74447919fd89521e.snbt"
+hash = "b9acb05e5f747374e9ede8d3a23d3de593f68f73f1992f3a654e087bcd2ddb80"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/75fe7cdf68581ede.snbt"
+hash = "c848fb57c4b63721d7165063f2bfdaa5c19d6cc6f65638386e2a735c454308d9"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/7609cf2a167b45c8.snbt"
+hash = "39204218a521401d2740d3ba77a6339e4e628d864762fd088e82902a1b678074"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/79c7738d7cedabd4.snbt"
+hash = "e2cce619b295485ddf20aec0dcd2240a3400c3632be02e7382b32a7af07855ce"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/Tier1_Seed Bag.snbt"
+hash = "fa6676940c15ea37d9edfc035178ad7823651267d34dbbde59c121356f699a94"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/Tier2_Seed Bag.snbt"
+hash = "5d21eefc2c18a87cb9f90c9a2c1205a8da6677ed695903ce0adb2fcae272f753"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ae2_basic_reward_table.snbt"
+hash = "21c00faab7fcea68c633d7e901e17a256ba62fceef2136d640b32931037dc21e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ae2_basic_rewards.snbt"
+hash = "060d7458c28072ef16a67c296b3e29c4bb4931aedb157240db1fea51d63936b7"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/amekanismr_dadvanced_loot_boxr.snbt"
+hash = "d58379c84498982dff12045ffb816cb5ac765539c1e9651733de1926b62bd2b5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/common.snbt"
+hash = "471525181cd8ff57b113c6e70d65c1e37c8c439ef62e49b60010b8ea4e9afdc1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/de_basic.snbt"
+hash = "21464b93fe6147e436f0c607ffa8d458cfd93b555cb39823ab559485aaefb0b2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/de_basic_2.snbt"
+hash = "8b964ecb219546a1e9d590da0ff98caf449631a451202301480f107e92a4db30"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/de_basic_3.snbt"
+hash = "2ee5577dab8a92849acb7d1c6cace6dd4fc93a2d0f4f7c652baeea9367b55d51"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/de_basic_4.snbt"
+hash = "8817e7921d3e31bc7226bc50740c8ea947ae6a609d05750b7b658ff52b17159c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/epic.snbt"
+hash = "2bbd34b3c98f0c386cab99cef3598248b279fcffdc103996e144ca930f3e4c24"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/evilcraft_basic_reward.snbt"
+hash = "c6e538e0b63d611f182c2e2f9d7ce1efb27f77ff359ea29ec2ed15bc43576ba2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/immersive_alloys.snbt"
+hash = "0b08ee9ce6bcff780989ddaa5dddd34883352301de8fe4a4039800006be8be16"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/immersive_blocks.snbt"
+hash = "c20ba0e8e3fb87cdaa58c6d19fb3f0b7d0253819a7d997d02d6bdabeef911d19"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/immersive_resources.snbt"
+hash = "d7c3c6969f337905f616ad62673e7d8968061c7910507b7d62914d0f4a0b31b1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/industrial_foregoing_advanced_bag.snbt"
+hash = "67f0461e1f670c82fbe2898d2bd12c8e2b2ad8c77c431a3d4161b1746b855606"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/industrial_foregoing_plastic_bag.snbt"
+hash = "0d3d16633d5ace3c166f178285b6c15dd6760e7fe874452cb280ca19f7a1ff49"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/legendary.snbt"
+hash = "83a93199aba1d3065470337e4259c0c97584ffef8e193d9ade3849f7da7ca512"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/mahou.snbt"
+hash = "d3b3cc21cf38103619784b86a294a858e542e62dc39f73a408e896bb2e83e111"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/mekanism.snbt"
+hash = "f0c0344e7f6af18290b232d320f10131d5ec7e960d0ad7e5cdb20b2f9125e88d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/mythic.snbt"
+hash = "dcab78276c0cc35baee42383e3739a7172ef994f527c1ece649a06954f2fa273"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/pnc_advanced_rewards.snbt"
+hash = "bda9699b9c8f457edd683b7028d035c61eb28e08b205ae10ed0afac8dcf49337"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/pnc_basic_rewards.snbt"
+hash = "b960c25cb0a36a386ac1d43376d3f017d6e2d97608686d09a4a6d5a3598b2826"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/pnc_pcb_rewards.snbt"
+hash = "c8fdf3f0babdecc843ac4d2a22f4dc822b4a139c00fdb4dc2eab8e9b6b1f8dfe"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/pnc_plastic_tier.snbt"
+hash = "ffd2006e9f7f9d9894e03ae15a043844f2ddee251b064b98e9f89dc14542d7cd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/powah_basic_loot.snbt"
+hash = "bac24a2e97334e984f31188ca5829ba6735ef16f5727d1db2af2536ae989c0c2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/powah_blazing.snbt"
+hash = "124afe8864a4bec20014c351b69a9e628b4422ca0fd4cb98166dbf6583e9542a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/powah_hardened.snbt"
+hash = "4cc6ccc0ce6fbdf9e66b3f751f46f4c9c4c273d1d7724f2e515cdd244df3ae73"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/powah_mats.snbt"
+hash = "f586daf67fcc14ce261bb1e01f669450d64d57d87cfd64619ad6981718101648"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/powah_niotic.snbt"
+hash = "da57aaa38db14909213d73b0b4b7c3e7658b9a65c040b7a9cc6a466f8c3b36e8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/powah_nitro.snbt"
+hash = "a757c9133211cf369dded512a86deaf381be96f27f391fd9f7e5ca3985dc952e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/powah_orb.snbt"
+hash = "3bbc3104136d97fe3404b36e670b30eea22f523a98222512235350b8edc45e81"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/powah_spirited.snbt"
+hash = "53b3695902ce7438fa27c4942854982598b9b4114199f3ab0084ed8dc1b80e87"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/rare.snbt"
+hash = "080cd0887731847bf45ff03a0281c906edb033bd7cfe06a125a55d9d7c996f4e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/rs_base_materials.snbt"
+hash = "c5156afd0d715b062a4ec0ae69af9155f1256cdb34f6783354aa04e77f4bbd97"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/rs_processors.snbt"
+hash = "183ba6cfeea19df05b73ae9cdb785db1c036e5dd09996bd5aef5a2e1417de2ba"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/steam_age_reward_table.snbt"
+hash = "f39806da3632eaf85dd28fccf883721ac1e8a04a7ec4945153ca7ae57dde6f9b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/tier1_seed_bag.snbt"
+hash = "49c5d809c359fb0e93fb3396cd324b753225c8d5df1be0fc86bca8262f103b31"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/tier2_seed_bag.snbt"
+hash = "65d33e609e419b37a8c801d5ab6892c11f19051d2ab1cc6cff76e7c8c2a65310"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/uncommon.snbt"
+hash = "ae24ba6ae483046d9ca411d6717d82ec1af4fb3c197351d45e9ddc07ca0157b5"
 
 [[files]]
 file = "mods/ae2.pw.toml"
