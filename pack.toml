@@ -1,12 +1,12 @@
 name = "Trial and Error SMP"
 author = "Mirraaa"
-version = "1.0.16"
+version = "1.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f3520d603db0949890e447c49375643fed900d837b5010a1983372e14660a845"
+hash = "9fd458efbb7c3658ad8122edd18e59e9953777afad62bf091f3cf77195dbbfb8"
 
 [versions]
 minecraft = "1.21.1"

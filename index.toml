@@ -1,6 +1,90 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ftbquests/quests/ae2.snbt"
+hash = "9d1538b408098beafaca8e8ef4d9b6f71562fbec2e645227b5fbc103e117493e"
+
+[[files]]
+file = "config/ftbquests/quests/apotheosis_2.snbt"
+hash = "47b600814f0fa5b289f59bbe4e462706720e37b90a0429b2355b1a01db3d3af7"
+
+[[files]]
+file = "config/ftbquests/quests/apotheosis_gear.snbt"
+hash = "f90e9a99116e1ec0f50464b30f3e6f9a4345eba33942a01fa878c7db89fcee7c"
+
+[[files]]
+file = "config/ftbquests/quests/apothic_enchanting.snbt"
+hash = "bbdda5009c7bf8c69f9254e71f4530a69ac36078388a197a7920c50fd6071a01"
+
+[[files]]
+file = "config/ftbquests/quests/applied_energistics_2.snbt"
+hash = "4b8ff0106ac95e4ea805f484d7d01bdee2972987172d44c6c6a004af00d38d4d"
+
+[[files]]
+file = "config/ftbquests/quests/ars_nouveau.snbt"
+hash = "82207fbcbdb58ffbc185da30a2213014459bc80bc72b2145f50a92f7a65db05e"
+
+[[files]]
+file = "config/ftbquests/quests/ars_nouveau2.snbt"
+hash = "c3e2fa2eee42e3afa7d451524693f2e8b03f6f75ede9f4d0692b1c70f3f0aa7c"
+
+[[files]]
+file = "config/ftbquests/quests/artifacts.snbt"
+hash = "d03b41b5c34530ab80a7a68155634ac4b33b9ba1c3f768ada97126993eeb3232"
+
+[[files]]
+file = "config/ftbquests/quests/cooking_and_brewing.snbt"
+hash = "a89b053e127f39a8ddc1782d3557d911737eb52fbccf2dd39d39569af2dc610f"
+
+[[files]]
+file = "config/ftbquests/quests/create.snbt"
+hash = "f32e429a185ce659c42e46e932c113ae223a53821e2662dead2a9e77244a1742"
+
+[[files]]
+file = "config/ftbquests/quests/create2.snbt"
+hash = "b53a1ade39e56da054a6dace1601a06c5084fa66a9b29c7180162e85d3171548"
+
+[[files]]
+file = "config/ftbquests/quests/create_addons.snbt"
+hash = "40f0a2c9396c2a70fc103d55be7b734e68e713d74490cdd49a5733df1062a1a6"
+
+[[files]]
+file = "config/ftbquests/quests/extended__advanced_ae.snbt"
+hash = "c85eb872124a31f9e12d8a2b01f3baddc5380df301def75cdd3a0c23af413a69"
+
+[[files]]
+file = "config/ftbquests/quests/food_and_farming.snbt"
+hash = "8aefdf0425a5e84fbadd15b66e8c98d4b055825b3053a324e42d399008adffad"
+
+[[files]]
+file = "config/ftbquests/quests/general_storage.snbt"
+hash = "314fcba74ddb059ca16fb2473a192866ba7c529a8cd11c0ba408be1395e7335b"
+
+[[files]]
+file = "config/ftbquests/quests/ice__fire.snbt"
+hash = "ac12d1b26bd9e189ff5b07476a52d37e7565326671e63bc4345788186f812482"
+
+[[files]]
+file = "config/ftbquests/quests/iron_spells_and_spellbooks.snbt"
+hash = "000d2d77cfc84717ee9a67e801efa94496f7f66bcf3096ef6550b9b392dab972"
+
+[[files]]
+file = "config/ftbquests/quests/irons_spells_spellbooks.snbt"
+hash = "e235bd837f8c136eb637a73b520c594081ffc8dac862e4b4a05c2db5f046f3b9"
+
+[[files]]
+file = "config/ftbquests/quests/oritech.snbt"
+hash = "b008e6d2665d2c76751a204d24fbfce31f599f4422fb8384a1cbbcab0b38c297"
+
+[[files]]
+file = "config/ftbquests/quests/oritech2.snbt"
+hash = "1bc93f2c384abddaffe4ebf99d490ba82393c6f5434eada0ea5afded3e37925f"
+
+[[files]]
+file = "config/ftbquests/quests/welcome.snbt"
+hash = "2bd438acc9371b9c3fb55191b054e42467d8a039d98bd3877437d6274a400dd3"
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
 metafile = true
@@ -68,6 +152,11 @@ metafile = true
 [[files]]
 file = "mods/artifacts.pw.toml"
 hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
+metafile = true
+
+[[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
 
 [[files]]
@@ -486,8 +575,23 @@ hash = "a98e1f88d266f72290c55f34318bc949c83ea7b16c8bb1e3bba76e5085422025"
 metafile = true
 
 [[files]]
+file = "mods/ftb-chunks-forge.pw.toml"
+hash = "fb08c651a13d41fc8512e6cddff76ff5acc06aa8bf453930c769cdfabadf1242"
+metafile = true
+
+[[files]]
 file = "mods/ftb-library-forge.pw.toml"
-hash = "1c653566b0cea97e9282c23458a28b7de879e5fd226f5bb3455502adabfc839d"
+hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "6abc4e7eed08c05e2d63f2edbc9c47fd7c2acd2fd968e03019d0e4f40f554e76"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
 metafile = true
 
 [[files]]
@@ -507,7 +611,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "0a933e834f0f816c326d0abeafaf1aa60310e2a5bc89bc67826cd1ffffce19c9"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
@@ -668,6 +772,11 @@ metafile = true
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa"
+metafile = true
+
+[[files]]
+file = "mods/oritech.pw.toml"
+hash = "634f9ffc8459dabfc17fab5dabe380c5f0c33c50e0c626bb7169fc552733c2c9"
 metafile = true
 
 [[files]]
