@@ -4435,34 +4435,28 @@ hash = "a98e1f88d266f72290c55f34318bc949c83ea7b16c8bb1e3bba76e5085422025"
 metafile = true
 
 [[files]]
-file = "mods/ftb-chunks-forge.pw.toml"
-hash = "fb08c651a13d41fc8512e6cddff76ff5acc06aa8bf453930c769cdfabadf1242"
-metafile = true
+file = "mods/ftb-chunks-neoforge-2101.1.25.jar"
+hash = "9b6d970fbffd59a1ba39f167bd0561390e526e19dcc2055e3acdd4a5292bb25b"
 
 [[files]]
-file = "mods/ftb-filter-system.pw.toml"
-hash = "8a133f808bce32c9a28edde809ec726800d5afa5c52458ed4befbd862dc9a013"
-metafile = true
+file = "mods/ftb-filter-system-neoforge-21.1.5.jar"
+hash = "0d6b9fe2d0d26ed326ed074b18d436d51e2a610042577093b2bba71f895f243b"
 
 [[files]]
-file = "mods/ftb-library-forge.pw.toml"
-hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
-metafile = true
+file = "mods/ftb-library-neoforge-2101.1.41.jar"
+hash = "c77728d73d363f50736c0e1ef071fd32f9743883e9352684737f352fcc042a7a"
 
 [[files]]
-file = "mods/ftb-quests-forge.pw.toml"
-hash = "6abc4e7eed08c05e2d63f2edbc9c47fd7c2acd2fd968e03019d0e4f40f554e76"
-metafile = true
+file = "mods/ftb-quests-neoforge-2101.1.42.jar"
+hash = "06457189752ba30e68580fd5052f3bf9628d4b9089c460bee05263800b705797"
 
 [[files]]
-file = "mods/ftb-teams-forge.pw.toml"
-hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
-metafile = true
+file = "mods/ftb-teams-neoforge-2101.1.12.jar"
+hash = "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
 
 [[files]]
-file = "mods/ftb-ultimine-forge.pw.toml"
-hash = "3529bc9c3a7b54933869be1d1d84a948d091c3d6064bbb6b17874d7c153b4dca"
-metafile = true
+file = "mods/ftb-ultimine-neoforge-2101.1.15.jar"
+hash = "1393a85ceb6e4794450d5f06043e3a033278e31b86de8e03950d8b87604b2213"
 
 [[files]]
 file = "mods/ftb-xmod-compat-neoforge-21.1.15.jar"
