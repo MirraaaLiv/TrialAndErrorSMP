@@ -1001,4 +1001,8 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "2d00024539b7752739e087c49738cc5a9e4bb2ae843f02a1f3ea87f77aee6332"
+hash = "4fe3d2668d169e223516f353805151d12d3bee8b1af0fa54c14aef18a5c3fc95"
+
+[[files]]
+file = "resourcepacks/QuestAssets.zip"
+hash = "4ca88de6da06acfd0c9d72751684d56716c9273627078c7e3e05191affd68506"
