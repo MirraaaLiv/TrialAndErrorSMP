@@ -1,1 +1,4 @@
 * text=auto eol=lf
+*.snbt -text
+*.toml -text
+*.json -text
